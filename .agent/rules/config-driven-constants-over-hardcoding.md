@@ -1,14 +1,19 @@
 ---
+trigger: glob
 description: >
   Derive expected values, contracts, and magic strings from a live single source of
   truth (a registry, a config file, a production constant) rather than hardcoding
   literal copies of them into tests and scripts. Prevents the exact fragility this
   rule was written to name: adding one new required question broke 46 tests because
   each had its own hardcoded, literal answer sequence with no shared source.
-globs: ["plugins/**/*.py", "plugins/**/*.yaml", "plugins/**/*.yml"]
+globs: "plugins/**/*.py, plugins/**/*.yaml, plugins/**/*.yml"
 ---
 
 # Rule: Config-Driven / Data-Driven Over Hardcoding
+
+## The Law
+
+All domain constants, contracts, and expected values MUST be imported from a single source of truth (`constants.py` or config); NEVER hardcode literal copies or interpolate SQL.
 
 ## Why This Rule Exists
 
@@ -37,7 +42,7 @@ hardcoding.
 3. **Test fixtures that drive a data-shaped contract (a question sequence, a required
    field list, an edge's `human_questions`) should build their expected input from the
    same registry/loader the production code uses**, not a parallel hardcoded list.
-   See `plugins/agent-agentic-os/tests/interview_helpers.py`'s
+   See `plugins/agent-agentic-os/skills/running-control-plane/tests/interview_helpers.py`'s
    `sequential_answers_for_edge()` — it asks `TransitionRegistry.load_default()`
    what an edge actually requires and derives the answer sequence from that, so a
    future universal question addition (or removal) only requires updating the
@@ -66,7 +71,7 @@ real duplication anyway (e.g. `adapters.py` independently re-defining
 `GUIDANCE_COMPLIANCE_CONFIRM_ANSWER` and `STATE_*` instead of importing them). This is
 standard practice, not a judgment call: **every domain constant used by more than one
 file — production or test — lives in exactly one shared module,
-`plugins/agent-agentic-os/scripts/control_plane/constants.py`.**
+`plugins/agent-agentic-os/skills/running-control-plane/scripts/control_plane/constants.py`.**
 
 **Before writing any state, decision type, actor, status, task type, or other
 domain-meaningful string literal: check `constants.py` first.** If the constant you
@@ -150,3 +155,8 @@ as a last-resort fallback if git is unavailable — never as the primary strateg
   `_resolve_repo_root()` (git-based) or an equivalent marker-anchored resolver.
 - Never rewrite `SCHEMA_MIGRATIONS` to reference `constants.py` — it is an immutable
   historical record and keeps its own literal strings forever.
+
+## Evaluation Checklist
+
+- [ ] Domain constants imported from `constants.py` or live config
+- [ ] SQL queries use `?` bind parameters (no string interpolation)
