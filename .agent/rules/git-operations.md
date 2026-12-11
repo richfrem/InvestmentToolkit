@@ -1,9 +1,14 @@
 ---
+trigger: glob
 description: Rules for safe git operations — what requires explicit approval, what is forbidden, and how to handle push & lockfile conflicts.
-globs: ["**/*"]
+globs: "**/*"
 ---
 
 # Git Operations Policy
+
+## The Law
+
+All changes MUST use feature branches and clean commits; NEVER force-push `main`, rewrite shared history, or bypass pre-push hooks.
 
 ## Hard Rules (never violate)
 
@@ -12,15 +17,11 @@ Never run `git stash`, `git stash pop`, or `git stash apply` unless the user exp
 **Reason:** Stashing risks applying stale edits onto new branches and causing silent regressions.
 
 ### 2. Machine-Local Install State Is Never Committed
-`skills-lock.json` (installed skill hashes and timestamps) and `plugin-retention.json` (per-machine
-enable/disable choices) describe one machine's `.agents/` install, like `.agents/ownership/`. All are
-gitignored.
+`skills-lock.json` and client runtime directories (`.agents/`, `.claude/`, `apm_modules/`) describe machine-local install state. All are gitignored.
 - **NEVER** commit or force-add them.
 - If an old branch still tracks either file and conflicts, untrack it instead of resolving markers:
   ```bash
-  git checkout --ours skills-lock.json
-  python3 plugins/plugin-manager/scripts/plugin_add.py plugins/ -y
-  git add skills-lock.json
+  git rm --cached skills-lock.json plugin-retention.json
   ```
 - **NEVER** edit conflict markers by hand (`<<<<<<<`, `=======`, `>>>>>>>`), and never leave a PR in conflict state.
 
@@ -37,21 +38,21 @@ Before **explicitly pushing** changes to GitHub (i.e., only when the user has is
    Run standard compliance, coding conventions, and structural audits on all modified plugins and skills from the repository root:
    - **Workspace Coding Conventions Audit**:
      ```bash
-     python3 plugins/dev-utils/scripts/workspace_conventions_auditor.py
+     python3 plugins/dev-utils/skills/enforcing-coding-conventions/scripts/workspace_conventions_auditor.py
      ```
    - **Compliance Audit**:
      ```bash
-     python3 plugins/agent-scaffolders/scripts/audit.py --path plugins/<plugin-name>
+     python3 plugins/agent-extension-authoring/skills/authoring-plugins/scripts/audit.py --path plugins/<plugin-name>
      ```
    - **Structural Audit**:
      ```bash
-     python3 plugins/agent-scaffolders/scripts/audit_plugin_structure.py plugins/<plugin-name>
+     python3 plugins/agent-extension-authoring/skills/authoring-plugins/scripts/audit_plugin_structure.py plugins/<plugin-name>
      ```
-   - **Cross-Platform Symlink Check**:
+   - **Copy-Manifest Drift Check**:
      ```bash
-     python3 .agents/skills/symlink-manager/scripts/symlink_manager.py diagnose
+     python3 plugins/agent-extension-authoring/skills/packaging-with-apm/scripts/materialize_copies.py --check
      ```
-   *Resolution Action:* If errors, missing references, or broken symlinks are reported, resolve them before committing or pushing. Never push with broken symlinks or failing convention audits.
+   *Resolution Action:* If errors, missing references, or drifted copies are reported, resolve them before committing or pushing (edit the canonical file, never a copy). Never push with drifted copies or failing convention audits.
 
 3. **Verify Clean Working Tree**: Verify working directory is clean (`git status`) and push with `-u origin <branch>`.
 
@@ -113,3 +114,12 @@ The CI gate (`Verify Evolution & Map Debt Compliance`) enforces this post-hoc. T
 - Fetching and merging `origin/main` into the current working feature branch to keep it current — **but only while on that feature branch, and only if no local unreviewed commits would be lost or detached**
 - `git checkout -b <branch>` when the user asks for a new branch **and no unreviewed local commits are present on the current branch**
 
+## Invariants & Forbidden Actions
+
+- NEVER force-push to `main` or shared branches.
+- NEVER commit directly to `main` or bypass git hooks.
+
+## Evaluation Checklist
+
+- [ ] Working on a feature/issue branch
+- [ ] Commits are clean and hooks pass

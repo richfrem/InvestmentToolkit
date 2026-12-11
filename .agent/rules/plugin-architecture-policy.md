@@ -1,125 +1,60 @@
 ---
-description: Universal rules for plugin file duplication, symlinks, cross-plugin resource bounds, Python script organization, and relative execution paths.
-globs: ["plugins/**/SKILL.md", "plugins/**/scripts/**/*.py", "plugins/**/*.md"]
+trigger: glob
+description: Universal rules for APM-native plugin packaging, self-contained skills, cross-plugin boundaries, Python script organization, and install-location-independent references.
+globs: "plugins/**/.apm/**, plugins/**/SKILL.md, plugins/**/scripts/**/*.py, plugins/**/*.md"
 ---
 
 # Plugin Architecture & Coupling Policy
 
-## 1. Hub-and-Spoke Resource Model & Installer Dereferencing
+Plugins are packaged and installed with [APM](https://github.com/microsoft/apm) (`0.33.0+`). Every plugin under `plugins/<plugin>/` uses the pure APM-native layout: primitives live inside `.apm/` (`.apm/skills/`, `.apm/agents/`, `.apm/hooks/`, `.apm/prompts/`, `.apm/instructions/`) and every skill is 100% self-contained in source and after install.
 
-1. **Authoring Model vs. Runtime Model**:
-   ```text
-   one canonical editable source
-   → managed file-level symlinks in skill source folders
-   → plugin installer dereferences symlinks into hard copies
-   → installed skills are fully self-contained
-   ```
-   Symlinks are used exclusively as a repository authoring and maintenance mechanism. The plugin installer dereferences all symlinks into physical hard copies during deployment into `.agents/`.
+## 1. The Iron Law
 
-2. **Self-Contained Installed Skills**:
-   An installed skill must be fully portable and independent. It must **NEVER** depend at runtime on:
-   - The source repository or source symlink
-   - The source plugin directory
-   - The repository root or monorepo environment
-   - Another installed plugin
-   - A sibling Python distribution or external runtime package
+Every skill in `plugins/<plugin>/.apm/skills/<skill>/` MUST be completely self-contained. All scripts, references, assets, tests, and evals live directly inside the owning skill directory as real files. Raw filesystem symlinks, transitional copy manifests (`symlinks.json`), and shared plugin-root `scripts/` hubs are forbidden.
 
-3. **Canonical Ownership**:
-   Every shared resource has exactly one editable canonical source owner in the repository. Consumers receive installer-materialized hard copies, which are deployed artifacts—not editable authorities. Do not create competing canonical source copies.
+## 2. Invariants & Forbidden Actions
 
----
+1. **Pure APM-Native Plugin Layout**:
+   - `plugins/<plugin>/apm.yml`: Primary package manifest specifying `name`, `version`, `description`, `author`, `license`, and `targets` (`claude,copilot,codex,antigravity`).
+   - `plugins/<plugin>/.claude-plugin/plugin.json`: Claude Code manifest with `author` as an object `{"name": "...", "email": "..."}` and no primitive path arrays (`skills`, `agents`, `hooks`, `commands`).
+   - `plugins/<plugin>/.apm/`: Single primitive root (`skills/`, `agents/`, `hooks/`, `prompts/`, `instructions/`). Never maintain duplicate root `skills/`, `agents/`, or `hooks/` folders alongside `.apm/`.
+   - **Zero Legacy Plumbing**: `plugin.yaml`, `symlinks.json`, `plugin-sources.json`, `plugin-retention.json`, `skills-lock.json`, `gemini-extension.json`, and `.agents/ownership/` are retired and forbidden.
+   - `lsp.json` (when present) must be a flat `{serverName: {command, ...}}` map (**SF-10**), never empty `{}` or wrapped in `{"languageServers": ...}`.
 
-## 2. Separation of Concerns & Loose Coupling
+2. **Self-Contained Skills & Cross-Skill Delegation**:
+   - **Zero Symlinks & Zero Climbing Paths**: Never create symlinks (`ln -s`) or reference parent paths in code blocks or inline code (`../../scripts/tool.py`, **SF-8**). Scripts run from their own skill boundary (`scripts/<tool>.py`).
+   - **Pluggable Independence**: An installed skill must never depend at runtime on the source repository, another plugin, an external sibling Python package, or a specific harness install path.
+   - **Cross-Skill & Cross-Plugin Delegation**: When capability lives in another skill or plugin, delegate by skill or agent name in natural language rather than cross-skill Python imports or relative script paths.
+   - **Sub-Agent Mirrors Forbidden**: Files in `.apm/agents/<name>.md` must be standalone agent definitions and never symlinks or verbatim copies of a skill's `SKILL.md` (**SF-12**).
 
-1. **Pluggable Independence**: If a user installs a skill via `plugin_add.py` or `uvx`, that skill MUST function completely in isolation. It cannot crash or halt because another plugin is uninstalled or missing.
-2. **Agent Delegation over Code Interfaces**: If a plugin requires coordination with another plugin, it must do so via Natural Language agent instructions (e.g., *"Please invoke the `<plugin>-agent` to..."*) rather than hardcoded Python imports, hidden filesystem state manipulations, or rigid cross-plugin bindings.
-3. **Cross-Plugin Wire Contracts**: Sharing schemas, references, assets, or executable contract helpers through installer-materialized hard copies is permitted. Cross-plugin Python runtime imports or cross-plugin directory symlinks are strictly forbidden.
+3. **Resource Placement by Purpose**:
+   | Directory | Purpose |
+   |---|---|
+   | `.apm/skills/<skill>/references/` | Schemas, contracts, and documentation the agent reads on demand |
+   | `.apm/skills/<skill>/scripts/` | Executable Python, validation, transformation, and helper scripts (cohesive subfolders allowed; no redundant `scripts/<plugin_name>/`) |
+   | `.apm/skills/<skill>/assets/` | Templates and static resources copied, embedded, or rendered |
+   | `.apm/skills/<skill>/tests/` & `evals/` | Unit test suites, fixtures, and evaluation scenarios |
+   | `.apm/hooks/` | `hooks.json` and harness-neutral hook scripts referenced via `${CLAUDE_PLUGIN_ROOT}/.apm/hooks/<script>.py` |
+   | `rules/` | Source governance rules (**not** deployed by APM per **SF-9**; copied to `.agent/rules/` during project setup and indexed in `AGENTS.md`) |
 
----
+4. **Harness-Neutral Hooks (**SF-11**)**:
+   Hook scripts execute under every target harness (`claude`, `copilot`, `codex`). They must locate sibling files via `Path(__file__).resolve()` and store project runtime state in harness-neutral directories (`context/`), never `.claude/` or `.agents/`.
 
-## 3. Plugin-Level Resource & Python Organization
+## 3. Install-Location-Independent References
 
-1. **One Canonical Plugin-Level `scripts/` Directory**:
-   Canonical Python code shared by skills belongs at the plugin root under `plugins/<plugin>/scripts/`.
-2. **Logical Subfolders Approved**:
-   Related Python scripts may be logically grouped into cohesive subfolders beneath `scripts/`.
-   Approved examples:
-   - `scripts/contracts/` (plugin-owned contracts and validation)
-   - `scripts/pandoc_fixes/` (cohesive implementation modules)
-   - `scripts/validation/` (input/output validation scripts)
-   - `scripts/media/` (media conversion and handling)
-3. **No Redundant Package-Name Directory**:
-   Do **NOT** add a redundant package-name directory inside `scripts/` (e.g. `scripts/<plugin_name>/...`). The enclosing plugin directory already establishes the domain context.
-4. **No Top-Level Sibling Runtime Packages**:
-   Top-level external runtime packages (e.g. `contracts/python/` or `runtime/python/`) must not exist as required external dependencies. All shared code must belong to an owning plugin.
+Installed primitives run from different directories per harness and scope (project `.claude/` / `.agents/` vs. global `~/.claude/` / `~/.agents/` / `~/.gemini/antigravity-cli/`).
 
----
-
-## 4. Resource Placement by Purpose
-
-Resource placement is determined strictly by **purpose**, not file extension:
-
-| Directory | Purpose |
+| Reference Target | Required Authoring Form |
 |---|---|
-| `references/` | Schemas, contracts, and documentation the agent reads |
-| `scripts/` | Executable Python, validation, transformation, and helper scripts |
-| `assets/` | Templates and static resources copied, embedded, transformed, or emitted |
-| `tests/fixtures/` | Plugin test evidence and test fixtures |
-| `evals/fixtures/` | Skill evaluation evidence and test cases |
+| Another skill or sub-agent | By name: *"use the `managing-adrs` skill"* |
+| A file in the same skill | Skill-relative path: `scripts/tool.py`, `references/guide.md` |
+| A sibling file in the same plugin | Relative Markdown link (`[text](../other-skill/SKILL.md)`) so APM rewrites or resolves it |
+| Forbidden in `SKILL.md`, references, agents, or hooks | Machine paths, repo-root paths, or harness install paths (`.agents/`, `.claude/`, `~/.apm/`, `apm_modules/`) |
 
----
+## 4. Evaluation Checklist
 
-## 5. Mandatory Symlink Workflow & Cross-Platform Protocol
-
-**NEVER create symlinks with `ln -s` directly.**  
-**NEVER create real file copies where a symlink should exist.**
-
-All symlink creation, repair, and auditing must go through `.agents/skills/symlink-manager/scripts/symlink_manager.py` and be recorded in `symlinks.json`.
-
-1. **File-Level Symlinks ONLY**:
-   All shared resources within or across plugins must use **file-level symlinks ONLY**. Directory-level symlinks are strictly forbidden because installation bridges drop them or fail on cross-platform checkouts.
-2. **Relative Targets ONLY**:
-   Every symlink target is a relative path from the link's own location (e.g. `../../../scripts/kernel.py`). Never point a symlink at an absolute or machine-specific path. Plugin install and plugin sync (`plugin_add.py`, `sync_with_inventory.py`) resolve these links into hard copies in `.agents/`; an absolute target breaks on every other checkout.
-3. **Zero Manual `ln -s`**:
-   Never invoke `ln -s` directly in the shell. Direct calls bypass the manifest, causing links to fail or disappear on fresh checkouts.
-4. **Canonical Source Locations**:
-   | Resource Type | Canonical Master Copy | Installed / Spoke Location |
-   |---|---|---|
-   | Python scripts | `plugins/<plugin-name>/scripts/` | `plugins/<plugin-name>/skills/<skill>/scripts/` |
-   | References / docs | `plugins/<plugin-name>/references/` | `plugins/<plugin-name>/skills/<skill>/references/` |
-   | Assets / templates | `plugins/<plugin-name>/assets/` | `plugins/<plugin-name>/skills/<skill>/assets/` |
-5. **Required 5-Step Symlink Workflow**:
-   - **Step 1: Diagnose first**
-     ```bash
-     python3 .agents/skills/symlink-manager/scripts/symlink_manager.py diagnose
-     ```
-     Identify every `? regular file (not a link)` and `✗ broken symlink` before touching anything.
-   - **Step 2: Remove real-file imposters**
-     If a file that should be a symlink is a regular file copy, delete the imposter first:
-     ```bash
-     rm -f path/to/real-file-that-should-be-symlink
-     ```
-   - **Step 3: Register link in manifest (`symlinks.json`)**
-     Record the canonical source and skill target via `symlink_manager.py` or formatted entry:
-     `{ "src": "canonical/source.py", "dst": "skill/scripts/source.py", "strategy": "symlink", "description": "..." }`
-   - **Step 4: Restore all from manifest**
-     ```bash
-     python3 .agents/skills/symlink-manager/scripts/symlink_manager.py restore
-     ```
-   - **Step 5: Verify clean status**
-     ```bash
-     python3 .agents/skills/symlink-manager/scripts/symlink_manager.py diagnose
-     ```
-     Ensure zero `? regular file` or `✗ broken symlink` entries remain before committing.
-
----
-
-## 6. Strict Relative Path Execution
-
-1. **Relative to Skill Root**: Inside `SKILL.md` workflows, path references must always be **relative to the skill root** (e.g., `../scripts/script.py` or `python3 scripts/script.py`). **Never use absolute paths or paths relative to the repository root.**
-2. **Self-Contained Content**: Every file a skill references must be present inside the skill's directory — either as a hard copy or a symlink.
-3. **Execution Context**:
-   Installed skills execute from dynamic target locations:
-   - `.agents/skills/<skill-name>/` (canonical)
-   - `.claude/skills/<skill-name>/`
-   Relative paths inside commands resolve from the skill root at the installed location. Verify paths against the installed structure, not the source tree.
+- [ ] Does `plugins/<plugin>/apm.yml` exist alongside a valid `.claude-plugin/plugin.json` (object `author`, no primitive arrays)?
+- [ ] Do all skills, agents, and hooks reside exclusively under `plugins/<plugin>/.apm/` with zero root duplicates and zero symlinks?
+- [ ] Are all script invocations inside `SKILL.md` and `references/` skill-relative (`scripts/...`) with zero `../` climbing paths in code blocks?
+- [ ] Do hook commands use `${CLAUDE_PLUGIN_ROOT}/.apm/hooks/<script>.py` and avoid hardcoded `.claude/` or `.agents/` state paths?
+- [ ] Do `audit_skill.py --mode source`, `audit_plugin_structure.py`, and `audit_rule.py --strict` pass with zero errors or warnings?
