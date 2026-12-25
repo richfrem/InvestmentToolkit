@@ -246,19 +246,19 @@ dependencies:
     .agents/skills/auditing-portfolio-data/references/modes/screener-integrity.md: sha256:6204a688bd46e10480df5736178ad4641ed5ad6fb2c7473e90ac9a8d777edeeb
     .agents/skills/auditing-portfolio-data/scripts/audit_coverage.py: sha256:87c90fa98e327fe5bd27af525cfc69e1bcbde58ec213ad1fe44dc12bb2bf54fc
     .agents/skills/auditing-portfolio-data/tests/test_audit_coverage.py: sha256:013e6ef89922aeae56d3c009e58aaaebf438649867319ed9b978106f1b36b541
-    .agents/skills/running-portfolio-reviews/SKILL.md: sha256:2fc60c02043e4313ab9463556cda0c1c7a6930110da433b02c022d893321d7ee
+    .agents/skills/running-portfolio-reviews/SKILL.md: sha256:c2305eb41ff51b054942dcf0f18dbbd8d32a931ffab45f12e2aa18e541ee76a6
     .agents/skills/running-portfolio-reviews/assets/templates/daily_report.md.template: sha256:140ff03a3ae4e70b032fe93bfb5406a937318153a0fc8e4cc38bfa1023a50d56
     .agents/skills/running-portfolio-reviews/assets/templates/daily_sweep.md.template: sha256:2ec1b5dadfbf04c18277900664f05155c4d11ffc8d28cfb710756272c98eed76
     .agents/skills/running-portfolio-reviews/assets/templates/thesis-challenge-prompt.md: sha256:295f9190acbc0ad6337516813b1e1248999a841a59adf7d3a7b2179073de6ff5
     .agents/skills/running-portfolio-reviews/assets/templates/weekly_report.md.template: sha256:9fa28ba961fa075d34d3c95539b299e211610bc3ba90882e4c7b7398680f0ec0
     .agents/skills/running-portfolio-reviews/assets/templates/weekly_sweep.md.template: sha256:e6d5cc7a9e1a28a827cdc3b35892bcee653eaf199d5c1ce53dee0b6744cbff1a
     .agents/skills/running-portfolio-reviews/evals/evals.json: sha256:d79e5e3f37412c1e5213f6a383320480a872aa21c7a430a6cdb5cc178cae3377
-    .agents/skills/running-portfolio-reviews/references/daily-brief-methodology.md: sha256:24d62f723c99e6db64be1ccc36ae3d35ac531f9cb287e252f74b79e19e0f406d
+    .agents/skills/running-portfolio-reviews/references/daily-brief-methodology.md: sha256:bad8dcdf305077315171d132018b214fdfac0ee92400a229e63550565b9983a4
     .agents/skills/running-portfolio-reviews/references/evolution-log.md: sha256:d7083312a73f394a875981aaf6401e85472848c9cd173d5eebb263767f5243f2
-    .agents/skills/running-portfolio-reviews/references/modes/daily-loop.md: sha256:e984562ea5cfdd4c93492318726bd15c6cc5e68559603b395ef3b4c1d97f5bf3
+    .agents/skills/running-portfolio-reviews/references/modes/daily-loop.md: sha256:0c4f0646ff3ba772efe2a768eb9dc4a160bc5181e0637f1bf79c852a89efe59d
     .agents/skills/running-portfolio-reviews/references/modes/external-review.md: sha256:85e6fb73551dfe5d2fe3eab5cbd98042ce02ffc9d20e285b2ba2aee614e37e63
-    .agents/skills/running-portfolio-reviews/references/modes/news-sweep.md: sha256:b854ca9c3efa90e5e1e05fcf57923d708e6f85e85d30eef20415fbf5595f0a1f
-    .agents/skills/running-portfolio-reviews/references/modes/weekly-review.md: sha256:ec8ad194b73b404953c76513a9268ec7e7a80a0881ef785ca8722312671f87b5
+    .agents/skills/running-portfolio-reviews/references/modes/news-sweep.md: sha256:bc8925f52ffb794797c48c9ebc7e264eee42eec419c40a2f6e0432365242d42f
+    .agents/skills/running-portfolio-reviews/references/modes/weekly-review.md: sha256:a5043dbe874ceb60e931384769e0c43c21c03500b85b27f068eae058ff542b5b
     .agents/skills/running-portfolio-reviews/references/news-sweep-model-assessment.md: sha256:788e7a04ef473f290c1a57978feb25c74355eb24f02d7025748cce67bdd82bd0
     .agents/skills/running-portfolio-reviews/scripts/daily_receipts.py: sha256:095a30c3a344ba013b51c90d13ed0583cb89c7b1375f7a4c614317fb816286a1
     .agents/skills/running-portfolio-reviews/scripts/news_sweep.py: sha256:a76947d00c12c674e648e620f3b6bb872b3cc1196b810162ecbe7d3f9b119982
@@ -285,7 +285,7 @@ dependencies:
     .agents/skills/setting-portfolio-targets/references/modes/pre-trade-analysis.md: sha256:1d3e27829448a66ce6321ab18ef24039179bbb5ab41bb921f8107e1d8eae32f1
     .agents/skills/setting-portfolio-targets/references/modes/rebalance.md: sha256:8014e652cc790498645935ac83f95cd3354863e3d9c76f6ed271f09ad58b216e
     .agents/skills/setting-portfolio-targets/references/modes/set-thesis-breakers.md: sha256:7be4c80b6cb094e93aa54dd0cc1c014f501cd3b4cd764e7fc446b812562a09f4
-    .agents/skills/setting-portfolio-targets/references/modes/strategic-review.md: sha256:1e289408ffa36175b2121cc7f25b60152ce1a52ffeb969c83cd1907d6233d7e9
+    .agents/skills/setting-portfolio-targets/references/modes/strategic-review.md: sha256:ca8d815cd72c8b0229766ca0f452f055908db1090a9a3bc673025075f5e2dc64
     .agents/skills/setting-portfolio-targets/references/modes/thesis-review.md: sha256:b90d0aca20d1b86e05cdc97d31a34318dc766b9f9e2f80800ef02e9e3b123e01
     .agents/skills/setting-portfolio-targets/references/modes/update-targets.md: sha256:8d5e56f40552098bb05d433e755db5c1d9d8611b827f2361dd06394f0b680ac0
     .agents/skills/setting-portfolio-targets/references/modes/ytd-return.md: sha256:f30aa7b6284ad92387baab69bb0c6043ab432a710224c5868f93e409f05ef4db
@@ -303,7 +303,7 @@ dependencies:
     .agents/skills/tracking-13f-filings/references/modes/analyze.md: sha256:0db188697c8922bbe4742c27f3a2f7d7a2501e3a0b7d1d46305a327a1cede70d
     .agents/skills/tracking-13f-filings/references/modes/track.md: sha256:173b3c011bda8b32ed1859e01735319d9c4e920d9e82fef4b32b8b147d0d172c
     .agents/skills/tracking-13f-filings/scripts/fetch_13f.py: sha256:ea85212ed3f63a3c59da1f383a92addbcee1f44b5d6195b97c7b8d835cc7e8cb
-    .agents/skills/valuing-investments/SKILL.md: sha256:76f92e24e8a16b6586e3b8aada960f43f7490daffe1b1b8535317c1536631672
+    .agents/skills/valuing-investments/SKILL.md: sha256:25ee814c37c93feb6e1cf585413b78d2982e6c71fff59e8020b0c96c155cb75e
     .agents/skills/valuing-investments/assets/templates/etf_analysis_template.json: sha256:31f9d5afb716ddd3fe9a442cbab96921bf955d250979ef24ac3860dd7ee04138
     .agents/skills/valuing-investments/assets/templates/projection_template.json: sha256:828d9d26ddbea019f046baa4dfe154d99f105f459d2060b4db79abc0888c93c1
     .agents/skills/valuing-investments/evals/evals.json: sha256:57d70e09b8a00cf39b309cf16410705bbd13894f0aff39570ab795d81a5a4f93
@@ -325,9 +325,9 @@ dependencies:
     .agents/skills/valuing-investments/references/modes/forward-challenge.md: sha256:1acd1476299559c7d818d5dcc758f2e694d375825e89dbdcc6eb8060c7234e2d
     .agents/skills/valuing-investments/references/modes/fund-analysis.md: sha256:c32cd91ef916368f13eb48011cdaffc00b650ab63550bf714a09f24b09edfca0
     .agents/skills/valuing-investments/references/modes/math-validation.md: sha256:2a2e0919f20f227f38ac6ac4f13bf90d1bea1e8e2b498f921a28bcd383e6f394
-    .agents/skills/valuing-investments/references/modes/research-sweep.md: sha256:25062c5c0ae70747d86759c28d20f8b1a2859b4211e5853a239fba77ce834a5b
-    .agents/skills/valuing-investments/references/modes/stock-intake.md: sha256:ad7813f7e492a088cc9ddd19b15cabcd0346af92549dbaf00499a307caa082ac
-    .agents/skills/valuing-investments/references/modes/update-analysis.md: sha256:4387c9640a4dd9dff7f46865210e71ef614feb28f69761bd6bdb59597db71024
+    .agents/skills/valuing-investments/references/modes/research-sweep.md: sha256:a3ec971414472617f55344741eab388e0f289c3be0b4c9d7900c1482676efd46
+    .agents/skills/valuing-investments/references/modes/stock-intake.md: sha256:c9d776566b73b9e36333796178d1fdf7f4f4bf48109d416be7b2cd2585c93581
+    .agents/skills/valuing-investments/references/modes/update-analysis.md: sha256:1da817c56212e5df3dc0b4f8e417fd82f41a0ac47fa2dad08da5fe9a98e19a79
     .agents/skills/valuing-investments/references/perform-stock-valuation-opus-version.md: sha256:e2ef7f0e8cd470319d72bc3e03c3da0b393f2abec6933c164fc2524723efc294
     .agents/skills/valuing-investments/references/stock_valuation_sequence.mmd: sha256:aa0dcaf1d5ac915231cd5f0e05ad7b23c75a917ebde9ef956c31468280704e00
     .agents/skills/valuing-investments/references/valuation-benchmarks.md: sha256:724c749019aafd50173c73266c3b95ee5ef39bb66ff7a9f6d21db1b44d447e54
@@ -365,7 +365,7 @@ dependencies:
     .claude/skills/running-portfolio-reviews/assets/templates/weekly_report.md.template: sha256:9fa28ba961fa075d34d3c95539b299e211610bc3ba90882e4c7b7398680f0ec0
     .claude/skills/running-portfolio-reviews/assets/templates/weekly_sweep.md.template: sha256:e6d5cc7a9e1a28a827cdc3b35892bcee653eaf199d5c1ce53dee0b6744cbff1a
     .claude/skills/running-portfolio-reviews/evals/evals.json: sha256:d79e5e3f37412c1e5213f6a383320480a872aa21c7a430a6cdb5cc178cae3377
-    .claude/skills/running-portfolio-reviews/references/daily-brief-methodology.md: sha256:24d62f723c99e6db64be1ccc36ae3d35ac531f9cb287e252f74b79e19e0f406d
+    .claude/skills/running-portfolio-reviews/references/daily-brief-methodology.md: sha256:bad8dcdf305077315171d132018b214fdfac0ee92400a229e63550565b9983a4
     .claude/skills/running-portfolio-reviews/references/evolution-log.md: sha256:d7083312a73f394a875981aaf6401e85472848c9cd173d5eebb263767f5243f2
     .claude/skills/running-portfolio-reviews/references/modes/daily-loop.md: sha256:0c4f0646ff3ba772efe2a768eb9dc4a160bc5181e0637f1bf79c852a89efe59d
     .claude/skills/running-portfolio-reviews/references/modes/external-review.md: sha256:85e6fb73551dfe5d2fe3eab5cbd98042ce02ffc9d20e285b2ba2aee614e37e63
@@ -461,7 +461,7 @@ dependencies:
     .claude/skills/valuing-investments/tests/test_research_parity_report.py: sha256:a398df42bb026f5f2990f7b26d8c4bb6d6f01a150148df6c29642c2975989ccf
   source: local
   local_path: ./plugins/portfolio-advisor
-  content_hash: sha256:cb9a5ff7ed1573a7b1346ca5687329fc0c73a45950e9575f0c7ec789196b84c2
+  content_hash: sha256:864a12e0ae77858e57531bb29f9e6831e9b961d6b695bf79384e2c8ffcfe271f
   package_targets:
   - agent-skills
   - claude
@@ -539,11 +539,11 @@ dependencies:
     .agents/skills/syncing-questrade-accounts/tests/test_questrade_price_refresh.py: sha256:6c8d6b451d7defc025ddaabd694ac17235fc5b205c70e24f464fa267e3de820e
     .agents/skills/syncing-questrade-accounts/tests/test_questrade_sync.py: sha256:243953e07accf6fa2b80940eb9dd10f8c9c42784de624f394a87224055a2660c
     .agents/skills/syncing-questrade-accounts/tests/test_questrade_trades_import.py: sha256:e10de107567d5341d4b86fb840c938ac6b34221ea4cfa69fc5a088dd141724b1
-    .agents/skills/trading-with-questrade/SKILL.md: sha256:8d388f5fda05eac148d2ed4551e5ef5edfa5c6cc3860c62351bc689b6bbaa3c8
+    .agents/skills/trading-with-questrade/SKILL.md: sha256:0dd5c5aaaebc3c33785d473e1c1ade59d7696f794ef7b4469504daf9ea5bb73f
     .agents/skills/trading-with-questrade/evals/evals.json: sha256:05fa6e21101a13fd01e96450fc579fd39fbc6d87bcc9e859f8f3890572538383
-    .agents/skills/trading-with-questrade/references/modes/deposit-funds.md: sha256:1fd50ab8caf0e97af4f9adf8805f9d2c80c8a398bd7853426f11a311076b5b7c
+    .agents/skills/trading-with-questrade/references/modes/deposit-funds.md: sha256:e19213cc29fb0d7804c21a68831f2291e930c414b4b308f3e3e54c6818141133
     .agents/skills/trading-with-questrade/references/modes/norberts-gambit.md: sha256:d918e42956cdea09551faeb4ad9d4fda1a79f97ab2f679844b974c2a0021d958
-    .agents/skills/trading-with-questrade/references/modes/order-draft.md: sha256:86a2bbe700db9224fae2827cd97a0b5716514b6f566b92cb31f9803b0299925c
+    .agents/skills/trading-with-questrade/references/modes/order-draft.md: sha256:1ecd9e430944d29cacffdefff38b3b40691e67ecfe3540799bafaf2926bf2c5c
     .agents/skills/trading-with-questrade/references/norberts-gambit-questrade.md: sha256:06611a04291874bc1fc53be9170d02077a34f60fcc9a3c54b50fe005cf34b98a
     .claude/skills/syncing-questrade-accounts/SKILL.md: sha256:4bd3f860151ea4cb0977b55e081b82421333d63c7127df7ff6692cb7485142cb
     .claude/skills/syncing-questrade-accounts/evals/evals.json: sha256:8082ce1092d98b580b3f42178a09b5e1f8f692b671d747fd552b1c5554c4b71d
@@ -631,13 +631,13 @@ dependencies:
   deployed_file_hashes:
     .agents/skills/managing-the-toolkit/SKILL.md: sha256:d631b9be988ae0b183c9fdb8c60134110b640a7f54db7a8133c94d945e20f38f
     .agents/skills/managing-the-toolkit/evals/evals.json: sha256:1de779ae375d47b65db8f0561aaf950e3d806a48a31843282b5da03f010927c1
-    .agents/skills/managing-the-toolkit/references/agent-quick-reference.md: sha256:ff8fe7d4ad1aecf7c48c2aaebc71025393e025b121abd6534d342a85f6d09510
+    .agents/skills/managing-the-toolkit/references/agent-quick-reference.md: sha256:ccc3eaee8b21aac1dbea418ff99a22768cd8b30dac3e97f58024078d66274282
     .agents/skills/managing-the-toolkit/references/data-architecture/sql/01_intelligence_ledger_schema.sql: sha256:72263c4a1e9905ab4453499025a50ee0c53144f6df6b01adb8c41be9a4202427
     .agents/skills/managing-the-toolkit/references/data-architecture/sql/02_portfolio_operations_schema.sql: sha256:f449b83e73979236835979343546a1a7735cd10683672ff91d53d2bcc5cd92e7
     .agents/skills/managing-the-toolkit/references/data-architecture/sql/03_domain_data_model_schema.sql: sha256:b03223f08ef0195c019062c10e6c2e09cd2f9eebf502489d095288fe7fcce383
     .agents/skills/managing-the-toolkit/references/evolution-log.md: sha256:15e9000249d6c285470a5338f5e2b09ac622c343caf2d087c1f9c85717d2e878
     .agents/skills/managing-the-toolkit/references/modes/maintenance-audits.md: sha256:9e0029f2a24601366f340aa8eefc9d5a86af3ed62b331b951c769444e14350c8
-    .agents/skills/managing-the-toolkit/references/modes/onboarding.md: sha256:bcc461d556dc24a9860d17ef27da8e0bb6eef56dd4e0b46d9f648dba5144f37a
+    .agents/skills/managing-the-toolkit/references/modes/onboarding.md: sha256:5b289625b2cb4f198d25d28a6e8e635be1802ce91a0bdbd6100b9292ab4bd724
     .agents/skills/managing-the-toolkit/references/modes/run-app.md: sha256:7a7e6a5e786145bfff9970ddf4b82ba22c565a87bd4a15642edd81cbd58009d4
     .agents/skills/managing-the-toolkit/references/modes/sqlite-admin.md: sha256:d1802bb5fc1ae5df1f4484d3a8e43111a04cbd779003a31472cd677a33a6aa0e
     .agents/skills/managing-the-toolkit/scripts/app_smoke_test.py: sha256:fadd19994440d2c62c25764abc27974529fd8e745c65205679cd44d65b593300
@@ -654,13 +654,13 @@ dependencies:
     .agents/skills/managing-the-toolkit/tests/test_sqlite_admin.py: sha256:ef845811ed79205592212f358c1991687fd7705271bf7510cd014dd5637376d0
     .claude/skills/managing-the-toolkit/SKILL.md: sha256:d631b9be988ae0b183c9fdb8c60134110b640a7f54db7a8133c94d945e20f38f
     .claude/skills/managing-the-toolkit/evals/evals.json: sha256:1de779ae375d47b65db8f0561aaf950e3d806a48a31843282b5da03f010927c1
-    .claude/skills/managing-the-toolkit/references/agent-quick-reference.md: sha256:ff8fe7d4ad1aecf7c48c2aaebc71025393e025b121abd6534d342a85f6d09510
+    .claude/skills/managing-the-toolkit/references/agent-quick-reference.md: sha256:ccc3eaee8b21aac1dbea418ff99a22768cd8b30dac3e97f58024078d66274282
     .claude/skills/managing-the-toolkit/references/data-architecture/sql/01_intelligence_ledger_schema.sql: sha256:72263c4a1e9905ab4453499025a50ee0c53144f6df6b01adb8c41be9a4202427
     .claude/skills/managing-the-toolkit/references/data-architecture/sql/02_portfolio_operations_schema.sql: sha256:f449b83e73979236835979343546a1a7735cd10683672ff91d53d2bcc5cd92e7
     .claude/skills/managing-the-toolkit/references/data-architecture/sql/03_domain_data_model_schema.sql: sha256:b03223f08ef0195c019062c10e6c2e09cd2f9eebf502489d095288fe7fcce383
     .claude/skills/managing-the-toolkit/references/evolution-log.md: sha256:15e9000249d6c285470a5338f5e2b09ac622c343caf2d087c1f9c85717d2e878
     .claude/skills/managing-the-toolkit/references/modes/maintenance-audits.md: sha256:9e0029f2a24601366f340aa8eefc9d5a86af3ed62b331b951c769444e14350c8
-    .claude/skills/managing-the-toolkit/references/modes/onboarding.md: sha256:bcc461d556dc24a9860d17ef27da8e0bb6eef56dd4e0b46d9f648dba5144f37a
+    .claude/skills/managing-the-toolkit/references/modes/onboarding.md: sha256:5b289625b2cb4f198d25d28a6e8e635be1802ce91a0bdbd6100b9292ab4bd724
     .claude/skills/managing-the-toolkit/references/modes/run-app.md: sha256:7a7e6a5e786145bfff9970ddf4b82ba22c565a87bd4a15642edd81cbd58009d4
     .claude/skills/managing-the-toolkit/references/modes/sqlite-admin.md: sha256:d1802bb5fc1ae5df1f4484d3a8e43111a04cbd779003a31472cd677a33a6aa0e
     .claude/skills/managing-the-toolkit/scripts/app_smoke_test.py: sha256:fadd19994440d2c62c25764abc27974529fd8e745c65205679cd44d65b593300
@@ -677,7 +677,7 @@ dependencies:
     .claude/skills/managing-the-toolkit/tests/test_sqlite_admin.py: sha256:ef845811ed79205592212f358c1991687fd7705271bf7510cd014dd5637376d0
   source: local
   local_path: ./plugins/toolkit-manager
-  content_hash: sha256:22d3b80eb453cc96a0ac64baa9c5694e6bf4172ad559d732a2160486767a06e9
+  content_hash: sha256:dc2360639c764d681abfb5a487e7c4483b97f026ba6c5208e3822c7c923277a4
   package_targets:
   - agent-skills
   - claude
@@ -857,17 +857,17 @@ dependencies:
   - .claude/skills/trading-via-tradingview/tests/test_tv_trades_import.py
   - .claude/skills/trading-via-tradingview/tests/test_watchlist_manager.py
   deployed_file_hashes:
-    .agents/skills/analyzing-charts/SKILL.md: sha256:46fa28eefe50ccbf800534e35200b46dfee354df9814a099cc899bba3b4f7e46
+    .agents/skills/analyzing-charts/SKILL.md: sha256:616917b980f896b9422132a60da2986945a0e871de943cfd8aff9a943a65074b
     .agents/skills/analyzing-charts/assets/templates/ta_thesis_template.md: sha256:9977bdfe0cbc9c79b3f6c034ea16c6436ee2baaf65f03cb384bcba42b0266e90
-    .agents/skills/analyzing-charts/evals/evals.json: sha256:2f71f82cadef25a5ac2ab148edc75b63053c99c496e83a5b7a012795a8e17b11
-    .agents/skills/analyzing-charts/references/modes/ta-daily-sweep.md: sha256:9fdd2549ca495ecfe3d781fa67921696172ff5b04fa1a4c6605427e369ec709e
+    .agents/skills/analyzing-charts/evals/evals.json: sha256:6866d8479c33628ea8fe1fa17a7231162e8cb25f2e7842ba8e0c7b952a343c1c
+    .agents/skills/analyzing-charts/references/modes/ta-daily-sweep.md: sha256:e700f737496eead504e0b263d947625ebab185b0e3b96ac27de724f88133e4ff
     .agents/skills/analyzing-charts/references/modes/ta-red-team.md: sha256:d115370b7f844192952f21c1f8add7664cd8748b2dc7deb1fe584073166df789
     .agents/skills/analyzing-charts/references/modes/ta-snapshot.md: sha256:f1478088a89b38ce1bf251d6a18297a162f303dcb6d64f9e126d3ca8f956ab57
     .agents/skills/analyzing-charts/references/modes/technical-analysis-expert.md: sha256:234bba37fa938f602c881a48ef515775af535e5ad0c9893a088559327aeb0cab
     .agents/skills/analyzing-charts/scripts/ta_sweep_batch.py: sha256:0eff649929bb45dc4eff71ca53ba45044081e8179b67294044067b86c7126c2b
     .agents/skills/analyzing-charts/scripts/ta_sweep_single.py: sha256:09133fbfd75e1d922139033fe61b0b67caf769419f8c2dc650c73f2ec23088d6
     .agents/skills/analyzing-charts/tests/test_ta_sweep_batch.py: sha256:53382c9e66b4f0bc55e7b3a63849925718ec70d8d45be4efac6612d8bf682333
-    .agents/skills/operating-tradingview-charts/SKILL.md: sha256:b0dae7b3214213701b7a7c190c79fed2d3867b5bcd4fcb83bcc9bfe54bf0bda9
+    .agents/skills/operating-tradingview-charts/SKILL.md: sha256:4ddd5d0048fe79847c82de173ccde785d51f606487ea4ed757b5fcf77e250a65
     .agents/skills/operating-tradingview-charts/assets/pinescript-indicators/ai-ta-levels.pine: sha256:c3b139a4f3376c9532e9d1132fb5460ae08bd489807f779517c48373b14033a8
     .agents/skills/operating-tradingview-charts/assets/pinescript-indicators/ai-thesis-overlay.pine: sha256:e20358ee30ea600512209aa8a4f4cc371d5b2d070173bcf9ded9f8f67bdc310e
     .agents/skills/operating-tradingview-charts/assets/pinescript-indicators/community-reference/ict-killzones-pivots-tfo.pine: sha256:1727708a457ac196e07c514b8cb09f18ed80786c37fafdae7fca605cb45557cd
@@ -879,43 +879,43 @@ dependencies:
     .agents/skills/operating-tradingview-charts/assets/pinescript-indicators/versions/ai-ta-levels/2.0.0.pine: sha256:2a09571d60a7e3016e4b98480d8addd5428d446eafa33a57660c65a9ba7bb565
     .agents/skills/operating-tradingview-charts/assets/pinescript-indicators/versions/ai-ta-levels/3.0.0.pine: sha256:618b87ea14e4768f26c9b965f46b684e19630bbeb9ff9f9f92d4886bfa1c0a7e
     .agents/skills/operating-tradingview-charts/assets/pinescript-indicators/versions/ai-ta-levels/4.0.0.pine: sha256:c3b139a4f3376c9532e9d1132fb5460ae08bd489807f779517c48373b14033a8
-    .agents/skills/operating-tradingview-charts/evals/evals.json: sha256:b23e3a616bb4a9faa3395c4c267e72f8862945a323de2f7577aca7b664774b78
+    .agents/skills/operating-tradingview-charts/evals/evals.json: sha256:1f208e7a0ca1d6f7dde9dc7d01944f8e18822f2cfc973c9d82f83bae7b7cb2e9
     .agents/skills/operating-tradingview-charts/references/PineScript_Agent_Skill_Rules.md: sha256:44bfb73ee0ac891b58d7e2fa6fa65d493cf27e85789dedda21609c3540f14f7a
     .agents/skills/operating-tradingview-charts/references/Top_TradingView_Indicators_Reference.md: sha256:eb89eb9ab4e5ef4535817d9ba1a002b04d646340f5a1eca72dfef58cdd272f8e
     .agents/skills/operating-tradingview-charts/references/chart-levels-per-symbol.md: sha256:0218794a37560cc54bc7f6bc6c7804852c2fca99c396ce9d616a8c494a80fe2f
     .agents/skills/operating-tradingview-charts/references/chart-types-reference.md: sha256:61a4f448fd895bf4ee425d0ce09cace2d9426cbec1adf0e121c04c37a06e1e2a
-    .agents/skills/operating-tradingview-charts/references/evolution-log.md: sha256:31a3830eeb845f26e2037075584c5925cb0a0c9feaa71ba2229f659c7dc1c7a9
-    .agents/skills/operating-tradingview-charts/references/modes/add-indicator.md: sha256:aeaf313becc2e95bd08dfa5965d1cf5b52e6f457349573b004eeb70d7e5099bd
-    .agents/skills/operating-tradingview-charts/references/modes/alert-list.md: sha256:784ec7c972486c43d36da47d349bab619090d8d6208687aa654da4630c94b490
+    .agents/skills/operating-tradingview-charts/references/evolution-log.md: sha256:fa1d8d46eb2d42bb26fbe19e4f8c4f3e4e44b03c0a37bee2dea90c7b13a737c3
+    .agents/skills/operating-tradingview-charts/references/modes/add-indicator.md: sha256:5417faa9d80dfc38a5171c937a03c6e8f53d751a8e14a2905b66ea99274d713c
+    .agents/skills/operating-tradingview-charts/references/modes/alert-list.md: sha256:1367beed6f560a7bb8525976598f5823b213b45cb443cf7945c5feac8e45baf7
     .agents/skills/operating-tradingview-charts/references/modes/alert-reconcile.md: sha256:6732478b12c49f1bd8504ab24649aa1de1528a51fbc2f736ce5dc6f055a6450a
-    .agents/skills/operating-tradingview-charts/references/modes/alert-sync.md: sha256:0e785197b160ede0026327e0f72859b80750032982ed73e0a3d96882bbc0b1c6
+    .agents/skills/operating-tradingview-charts/references/modes/alert-sync.md: sha256:7ad4c594a675d6b62919b0bdbb6ab0671e5640a905c0d81f3086c322c29ba406
     .agents/skills/operating-tradingview-charts/references/modes/author-pine-script.md: sha256:912567a132da38df37ca6931c954b5e90126fb8747d1573fc6706a3bb7946657
     .agents/skills/operating-tradingview-charts/references/modes/batch-price-levels.md: sha256:7328eac3b8207566bd7c011e837310bf0e01592950a8366d194fa847e65d4f8d
-    .agents/skills/operating-tradingview-charts/references/modes/change-symbol.md: sha256:80ef92e1ceb18a677b2873d6af2d532875a7c4cb5171bda1b612592cb2687f0c
-    .agents/skills/operating-tradingview-charts/references/modes/change-type.md: sha256:6bbfd16cce60e3f07eb6371c2e79b61e398829a0def806c6bffd4fe03a3a1f4e
+    .agents/skills/operating-tradingview-charts/references/modes/change-symbol.md: sha256:b6f775cd63be9bb36e353e99518711a039a53e3bf1e94ad3b14fc22d933a0440
+    .agents/skills/operating-tradingview-charts/references/modes/change-type.md: sha256:82531bd09cb11e2b6bd4b8c5af9df1483e3b7517c4c4715c44c7e6c05a4b2906
     .agents/skills/operating-tradingview-charts/references/modes/chart-setup.md: sha256:2fba55944c5ed19061d3e77ae02b4646d60188696498af3e7b9d1a544bc2996a
     .agents/skills/operating-tradingview-charts/references/modes/chart-snapshot.md: sha256:fd396ef451a29872c2975830c53119fdc0b15d34fb5399fd7b89f98529f17365
     .agents/skills/operating-tradingview-charts/references/modes/draw.md: sha256:625699f24ce244f2ff2f3f1f493d4e90636e1b56e21ce7f6a2921bd2639a2b5f
     .agents/skills/operating-tradingview-charts/references/modes/manage-indicators.md: sha256:f51d0bf974db106650650d8c4c3118917e5a4cc7d08d064d345e84f82dd56483
     .agents/skills/operating-tradingview-charts/references/modes/pine-inject.md: sha256:13280d5d6da464ecb4a546bf2a0f5b453c5237ae8dacb63698531ea3040393ce
     .agents/skills/operating-tradingview-charts/references/modes/save-indicator.md: sha256:0054c0bf50bdf215d27f9ccec82e75fe687f3daedffcfd2cce477eeccae182ef
-    .agents/skills/operating-tradingview-charts/references/modes/setup.md: sha256:2df02fadcb514d6ff3a08f488b7a76f94e8e65d920403a10b6b31a7e319fee67
+    .agents/skills/operating-tradingview-charts/references/modes/setup.md: sha256:764216dc426dbbf3b96260db1a97bfaed2193632ddc74bfc8af1d1ff20f67af9
     .agents/skills/operating-tradingview-charts/references/modes/thesis-overlay.md: sha256:b82d850190162953f1947a98c2f512c3eb62251c41281a7fec22436b87b506b8
     .agents/skills/operating-tradingview-charts/references/pinescript_overview.md: sha256:21bdbb16800fbe20782ed125d2aae1635c98f930e1e93451b760e6744d3502cd
     .agents/skills/operating-tradingview-charts/references/playbooks/README.md: sha256:c501c9b7a0aae686a747cf6275def5b390cbca5f08e5bbd6f09ab9cf009d48e9
     .agents/skills/operating-tradingview-charts/references/self-evolution-profile.md: sha256:13dcf9041ce8b9bd01a4d00fad81955d4ad58f2bae4f916ed633d2f67cc6e0ed
     .agents/skills/operating-tradingview-charts/scripts/batch_update_price_levels.py: sha256:ac8c718889686133f69c278e4f491c6441a80385015b119bdfddda41a48cc8e8
     .agents/skills/operating-tradingview-charts/scripts/pine_source_reader.py: sha256:d43050dc260b879c8c7e6fc1c9dc05c0637254bccf772131331b654e44a7cd0b
-    .agents/skills/operating-tradingview-charts/scripts/tv_create_alerts.py: sha256:72530c25c5cc562274192aca85de6c8a779b0392c1f47775d82ad00ffee04efe
-    .agents/skills/operating-tradingview-charts/scripts/tv_draw.py: sha256:95fd73e370b215d736d3ce52ac8351fb7c8e7ef36386d40098a0f1211f9f6779
-    .agents/skills/operating-tradingview-charts/scripts/tv_list_alerts.py: sha256:4fae0a31184b976d89465c1832ebdb34e5d9dbe70190675d54a374f9a712fbc8
+    .agents/skills/operating-tradingview-charts/scripts/tv_create_alerts.py: sha256:fa7729775072fcd98162e76582d6407c72a19470b565fae8b16815599d054db2
+    .agents/skills/operating-tradingview-charts/scripts/tv_draw.py: sha256:272d118d580c4a0fd15d7938395dcd45c7cfd2e050c8571ba6e3cc7de3ed664a
+    .agents/skills/operating-tradingview-charts/scripts/tv_list_alerts.py: sha256:e796281380506b1c1ed325e6f735e53402b82b833ff69458c729f96e2b9ff40a
     .agents/skills/operating-tradingview-charts/scripts/tv_manage_indicators.py: sha256:ed74c6fcf93f42e2da463eb39d924262b8f0d067f536535db983041de3cd6e5b
     .agents/skills/operating-tradingview-charts/scripts/tv_pine_inject.py: sha256:10cc6196db9636a01b37549dc765f675f5f54487ceec01c30f851eb936e1fe2d
     .agents/skills/operating-tradingview-charts/scripts/tv_pine_manager.py: sha256:ad867c9ecd67fc79af6c3dd17bc5c0cb25eca3da3bdef5044ca1f2e7cf36deab
     .agents/skills/operating-tradingview-charts/scripts/tv_quote.py: sha256:ab6c55e519b8d3c4dba1946162ee52767579eee62c3fb8d905b075e6a676f4e9
     .agents/skills/operating-tradingview-charts/scripts/tv_thesis_overlay.py: sha256:36cfe9b1b8962ff8e29a1f6f04cb55829cbb5ecb0c43c6e432c216608c939f14
     .agents/skills/operating-tradingview-charts/tests/test_batch_update_price_levels.py: sha256:a5b4c55093eebff4c8aadb1fbcbd2ed806725e740e9b42bd207baa0db60fdf7c
-    .agents/skills/operating-tradingview-charts/tests/test_pine_source_reader.py: sha256:6159566ec62c7bb2fb81e97207291772db5748ee4abb8dc4e2a92a732a1cab6e
+    .agents/skills/operating-tradingview-charts/tests/test_pine_source_reader.py: sha256:e33d0e800fa30beb2c8e39ceada954c5ece266fff2cbfb5b3eb2758659b7bf72
     .agents/skills/operating-tradingview-charts/tests/test_tv_alert_reconcile.py: sha256:72946401fcd56ef11a6b6aee111b657e5209828c727e3ce26c516d7648d0fe5c
     .agents/skills/operating-tradingview-charts/tests/test_tv_create_alerts.py: sha256:1cc7283080be2c695920112fea4212f2cf558374273c71154bc5260815a113ec
     .agents/skills/operating-tradingview-charts/tests/test_tv_list_alerts.py: sha256:c50ba17854d7e500b9d06ad32163d067839b926b356691d7d10c31e72b538fa5
@@ -923,34 +923,34 @@ dependencies:
     .agents/skills/operating-tradingview-charts/tests/test_tv_pine_manager.py: sha256:f780d6eb5c1effc181346a60b21ba702c8e3ab145eea4777551e3f7134fd2b11
     .agents/skills/operating-tradingview-charts/tests/test_tv_thesis_overlay.py: sha256:92f57688dadf962beda9d32ed650cb034180d907cc6470f08b86c4dbbfa8e6ea
     .agents/skills/trading-via-tradingview/SKILL.md: sha256:2df1c96c200a72dbb72248349f37f23f41ce6b873a4d2a5ccbed40e31918382b
-    .agents/skills/trading-via-tradingview/evals/evals.json: sha256:c28ec6f2fb7a10eb0dce6f87fdb03946d6c94aae04930125054a3e271ddf1edd
+    .agents/skills/trading-via-tradingview/evals/evals.json: sha256:59b97a4150fb9f19545c0e8cd7435ef1c84f337b8cab078d897274e8d9a56b80
     .agents/skills/trading-via-tradingview/references/modes/cancel-order.md: sha256:a54f60821ab32a1be2275d0bba5ceb5cd265ccd6ccdbddbf4754e3dc2e574133
-    .agents/skills/trading-via-tradingview/references/modes/get-orders.md: sha256:c8d389dd0dabfa1c16e2f64c6fa908716392959c8b14e42587d471915a4d5232
-    .agents/skills/trading-via-tradingview/references/modes/manage-watchlists.md: sha256:cee54d2de1f0885704d17c9c4213eaf979f850b9e0e6c97e163b80630247ebcf
+    .agents/skills/trading-via-tradingview/references/modes/get-orders.md: sha256:77828721b594db57ae183ab5aa1edcdd3e8a31f2fcfb1454c8bfbe180bfc2f28
+    .agents/skills/trading-via-tradingview/references/modes/manage-watchlists.md: sha256:6b0890e9aca271d8392210d9ce0034a72339f35fd4e4689cdfbb91b52a4c365a
     .agents/skills/trading-via-tradingview/references/modes/modify-order.md: sha256:2805192c79280f4971fac2d90fdf25010b6ec26c132c65866473cdffe7c43cec
     .agents/skills/trading-via-tradingview/references/modes/place-order.md: sha256:f6efd65434c442cdb00ece86916c7ac66f2a6b9b5ebd412dc3354e2f925f2ce8
-    .agents/skills/trading-via-tradingview/references/modes/portfolio-sync.md: sha256:7a95aec3a64c85568222ef791a044b8fa214f2da9d1dce483e67d7f1bf80dd3f
-    .agents/skills/trading-via-tradingview/references/modes/price-refresh.md: sha256:370eaef5a4dc755a118e5e66ced0e5844b5c25bd8d7dfb6295aa7834d0a24381
+    .agents/skills/trading-via-tradingview/references/modes/portfolio-sync.md: sha256:2549e5bcdb91cf9bbc56575f9650f3441466657e28282a77516d8de42f5dca0b
+    .agents/skills/trading-via-tradingview/references/modes/price-refresh.md: sha256:e68fe2e99911d5f6e1568517969408761cfcaa3a6d20ed6e9ebcd848a6e76eeb
     .agents/skills/trading-via-tradingview/references/tradingview-ui-reading.md: sha256:9903f94322f72509dfe27079ecf274b2317c1a19f5869a697c7ab8610de20580
-    .agents/skills/trading-via-tradingview/scripts/tv_cancel_order.py: sha256:c10b6d97eeb36c5ce6efd1598529a537854e536770eed22fec24030113959cf2
-    .agents/skills/trading-via-tradingview/scripts/tv_get_orders.py: sha256:396d1b9958c5670d27d4c17dc70b66711393fdd20fa0d8dfef9e25e2093e63ef
-    .agents/skills/trading-via-tradingview/scripts/tv_modify_order.py: sha256:d7de2270c50949b52c41439c9bcd0d5b1dbcf00f03133c5457d84c451d4c6d47
-    .agents/skills/trading-via-tradingview/scripts/tv_trades_import.py: sha256:f2f1b3f7133eebf07b5867578c549fcadc72bdd9657ccf712af34d9a93074d46
-    .agents/skills/trading-via-tradingview/scripts/watchlist_manager.py: sha256:52b683132959913679c0599541258d68528fb3c94620660ef34ec42af0971bf7
+    .agents/skills/trading-via-tradingview/scripts/tv_cancel_order.py: sha256:d22cfb33a230babebeb67743fca2803608c95de34b39fb61a84ead3564c7ce4a
+    .agents/skills/trading-via-tradingview/scripts/tv_get_orders.py: sha256:689e1be333a54b3ad1c82e03a67a9eff4fffc8b94300f21679f89e4b59cb2fbe
+    .agents/skills/trading-via-tradingview/scripts/tv_modify_order.py: sha256:d5e89928670039d2301cea01255972aee2edd9d08709e1f78fc2647be895b3c8
+    .agents/skills/trading-via-tradingview/scripts/tv_trades_import.py: sha256:087efc17ff7759db047a037a28e9b5ff7ef52fddc9abe46fbe0325a01af446d6
+    .agents/skills/trading-via-tradingview/scripts/watchlist_manager.py: sha256:654f5143781fa21587ed76dfac5a65622c759ee6e6e87fe4b1964bb6b34bbecb
     .agents/skills/trading-via-tradingview/tests/test_tv_trades_import.py: sha256:9bfb6c0f9d34738a93b8e802eca5e986d921f285c7793dedcadeebd56e3fff4f
     .agents/skills/trading-via-tradingview/tests/test_watchlist_manager.py: sha256:d4346b4a9eb973e769fc7dbbb885596c8d2381ec4baf08fe503165a1a1c81e59
-    .claude/agents/ta-guide.md: sha256:2defab3234aa81ddca6a0bdda65d46c87e212d4b5271d6466a2c35cb6b65aa76
-    .claude/skills/analyzing-charts/SKILL.md: sha256:3fcb82c86fb2df4208dc862aa5ca0f7321a2b44f46fd1875f76f6f9dcca9e324
+    .claude/agents/ta-guide.md: sha256:73307b143609ec53584bfe8588f0a13b17280973fe53f8cc757d3f7ad405388b
+    .claude/skills/analyzing-charts/SKILL.md: sha256:616917b980f896b9422132a60da2986945a0e871de943cfd8aff9a943a65074b
     .claude/skills/analyzing-charts/assets/templates/ta_thesis_template.md: sha256:9977bdfe0cbc9c79b3f6c034ea16c6436ee2baaf65f03cb384bcba42b0266e90
-    .claude/skills/analyzing-charts/evals/evals.json: sha256:2f71f82cadef25a5ac2ab148edc75b63053c99c496e83a5b7a012795a8e17b11
-    .claude/skills/analyzing-charts/references/modes/ta-daily-sweep.md: sha256:9fdd2549ca495ecfe3d781fa67921696172ff5b04fa1a4c6605427e369ec709e
+    .claude/skills/analyzing-charts/evals/evals.json: sha256:6866d8479c33628ea8fe1fa17a7231162e8cb25f2e7842ba8e0c7b952a343c1c
+    .claude/skills/analyzing-charts/references/modes/ta-daily-sweep.md: sha256:e700f737496eead504e0b263d947625ebab185b0e3b96ac27de724f88133e4ff
     .claude/skills/analyzing-charts/references/modes/ta-red-team.md: sha256:d115370b7f844192952f21c1f8add7664cd8748b2dc7deb1fe584073166df789
     .claude/skills/analyzing-charts/references/modes/ta-snapshot.md: sha256:f1478088a89b38ce1bf251d6a18297a162f303dcb6d64f9e126d3ca8f956ab57
     .claude/skills/analyzing-charts/references/modes/technical-analysis-expert.md: sha256:234bba37fa938f602c881a48ef515775af535e5ad0c9893a088559327aeb0cab
     .claude/skills/analyzing-charts/scripts/ta_sweep_batch.py: sha256:0eff649929bb45dc4eff71ca53ba45044081e8179b67294044067b86c7126c2b
     .claude/skills/analyzing-charts/scripts/ta_sweep_single.py: sha256:09133fbfd75e1d922139033fe61b0b67caf769419f8c2dc650c73f2ec23088d6
     .claude/skills/analyzing-charts/tests/test_ta_sweep_batch.py: sha256:53382c9e66b4f0bc55e7b3a63849925718ec70d8d45be4efac6612d8bf682333
-    .claude/skills/operating-tradingview-charts/SKILL.md: sha256:b0dae7b3214213701b7a7c190c79fed2d3867b5bcd4fcb83bcc9bfe54bf0bda9
+    .claude/skills/operating-tradingview-charts/SKILL.md: sha256:4ddd5d0048fe79847c82de173ccde785d51f606487ea4ed757b5fcf77e250a65
     .claude/skills/operating-tradingview-charts/assets/pinescript-indicators/ai-ta-levels.pine: sha256:c3b139a4f3376c9532e9d1132fb5460ae08bd489807f779517c48373b14033a8
     .claude/skills/operating-tradingview-charts/assets/pinescript-indicators/ai-thesis-overlay.pine: sha256:e20358ee30ea600512209aa8a4f4cc371d5b2d070173bcf9ded9f8f67bdc310e
     .claude/skills/operating-tradingview-charts/assets/pinescript-indicators/community-reference/ict-killzones-pivots-tfo.pine: sha256:1727708a457ac196e07c514b8cb09f18ed80786c37fafdae7fca605cb45557cd
@@ -962,43 +962,43 @@ dependencies:
     .claude/skills/operating-tradingview-charts/assets/pinescript-indicators/versions/ai-ta-levels/2.0.0.pine: sha256:2a09571d60a7e3016e4b98480d8addd5428d446eafa33a57660c65a9ba7bb565
     .claude/skills/operating-tradingview-charts/assets/pinescript-indicators/versions/ai-ta-levels/3.0.0.pine: sha256:618b87ea14e4768f26c9b965f46b684e19630bbeb9ff9f9f92d4886bfa1c0a7e
     .claude/skills/operating-tradingview-charts/assets/pinescript-indicators/versions/ai-ta-levels/4.0.0.pine: sha256:c3b139a4f3376c9532e9d1132fb5460ae08bd489807f779517c48373b14033a8
-    .claude/skills/operating-tradingview-charts/evals/evals.json: sha256:b23e3a616bb4a9faa3395c4c267e72f8862945a323de2f7577aca7b664774b78
+    .claude/skills/operating-tradingview-charts/evals/evals.json: sha256:1f208e7a0ca1d6f7dde9dc7d01944f8e18822f2cfc973c9d82f83bae7b7cb2e9
     .claude/skills/operating-tradingview-charts/references/PineScript_Agent_Skill_Rules.md: sha256:44bfb73ee0ac891b58d7e2fa6fa65d493cf27e85789dedda21609c3540f14f7a
     .claude/skills/operating-tradingview-charts/references/Top_TradingView_Indicators_Reference.md: sha256:eb89eb9ab4e5ef4535817d9ba1a002b04d646340f5a1eca72dfef58cdd272f8e
     .claude/skills/operating-tradingview-charts/references/chart-levels-per-symbol.md: sha256:0218794a37560cc54bc7f6bc6c7804852c2fca99c396ce9d616a8c494a80fe2f
     .claude/skills/operating-tradingview-charts/references/chart-types-reference.md: sha256:61a4f448fd895bf4ee425d0ce09cace2d9426cbec1adf0e121c04c37a06e1e2a
-    .claude/skills/operating-tradingview-charts/references/evolution-log.md: sha256:ce9f2d8cd8628176389924dd8e37c03205d10e168756ef4b49dd721ca2441d32
-    .claude/skills/operating-tradingview-charts/references/modes/add-indicator.md: sha256:aeaf313becc2e95bd08dfa5965d1cf5b52e6f457349573b004eeb70d7e5099bd
-    .claude/skills/operating-tradingview-charts/references/modes/alert-list.md: sha256:784ec7c972486c43d36da47d349bab619090d8d6208687aa654da4630c94b490
+    .claude/skills/operating-tradingview-charts/references/evolution-log.md: sha256:fa1d8d46eb2d42bb26fbe19e4f8c4f3e4e44b03c0a37bee2dea90c7b13a737c3
+    .claude/skills/operating-tradingview-charts/references/modes/add-indicator.md: sha256:5417faa9d80dfc38a5171c937a03c6e8f53d751a8e14a2905b66ea99274d713c
+    .claude/skills/operating-tradingview-charts/references/modes/alert-list.md: sha256:1367beed6f560a7bb8525976598f5823b213b45cb443cf7945c5feac8e45baf7
     .claude/skills/operating-tradingview-charts/references/modes/alert-reconcile.md: sha256:6732478b12c49f1bd8504ab24649aa1de1528a51fbc2f736ce5dc6f055a6450a
-    .claude/skills/operating-tradingview-charts/references/modes/alert-sync.md: sha256:0e785197b160ede0026327e0f72859b80750032982ed73e0a3d96882bbc0b1c6
+    .claude/skills/operating-tradingview-charts/references/modes/alert-sync.md: sha256:7ad4c594a675d6b62919b0bdbb6ab0671e5640a905c0d81f3086c322c29ba406
     .claude/skills/operating-tradingview-charts/references/modes/author-pine-script.md: sha256:912567a132da38df37ca6931c954b5e90126fb8747d1573fc6706a3bb7946657
     .claude/skills/operating-tradingview-charts/references/modes/batch-price-levels.md: sha256:7328eac3b8207566bd7c011e837310bf0e01592950a8366d194fa847e65d4f8d
-    .claude/skills/operating-tradingview-charts/references/modes/change-symbol.md: sha256:80ef92e1ceb18a677b2873d6af2d532875a7c4cb5171bda1b612592cb2687f0c
-    .claude/skills/operating-tradingview-charts/references/modes/change-type.md: sha256:6bbfd16cce60e3f07eb6371c2e79b61e398829a0def806c6bffd4fe03a3a1f4e
+    .claude/skills/operating-tradingview-charts/references/modes/change-symbol.md: sha256:b6f775cd63be9bb36e353e99518711a039a53e3bf1e94ad3b14fc22d933a0440
+    .claude/skills/operating-tradingview-charts/references/modes/change-type.md: sha256:82531bd09cb11e2b6bd4b8c5af9df1483e3b7517c4c4715c44c7e6c05a4b2906
     .claude/skills/operating-tradingview-charts/references/modes/chart-setup.md: sha256:2fba55944c5ed19061d3e77ae02b4646d60188696498af3e7b9d1a544bc2996a
     .claude/skills/operating-tradingview-charts/references/modes/chart-snapshot.md: sha256:fd396ef451a29872c2975830c53119fdc0b15d34fb5399fd7b89f98529f17365
     .claude/skills/operating-tradingview-charts/references/modes/draw.md: sha256:625699f24ce244f2ff2f3f1f493d4e90636e1b56e21ce7f6a2921bd2639a2b5f
     .claude/skills/operating-tradingview-charts/references/modes/manage-indicators.md: sha256:f51d0bf974db106650650d8c4c3118917e5a4cc7d08d064d345e84f82dd56483
     .claude/skills/operating-tradingview-charts/references/modes/pine-inject.md: sha256:13280d5d6da464ecb4a546bf2a0f5b453c5237ae8dacb63698531ea3040393ce
     .claude/skills/operating-tradingview-charts/references/modes/save-indicator.md: sha256:0054c0bf50bdf215d27f9ccec82e75fe687f3daedffcfd2cce477eeccae182ef
-    .claude/skills/operating-tradingview-charts/references/modes/setup.md: sha256:2df02fadcb514d6ff3a08f488b7a76f94e8e65d920403a10b6b31a7e319fee67
+    .claude/skills/operating-tradingview-charts/references/modes/setup.md: sha256:764216dc426dbbf3b96260db1a97bfaed2193632ddc74bfc8af1d1ff20f67af9
     .claude/skills/operating-tradingview-charts/references/modes/thesis-overlay.md: sha256:b82d850190162953f1947a98c2f512c3eb62251c41281a7fec22436b87b506b8
     .claude/skills/operating-tradingview-charts/references/pinescript_overview.md: sha256:21bdbb16800fbe20782ed125d2aae1635c98f930e1e93451b760e6744d3502cd
     .claude/skills/operating-tradingview-charts/references/playbooks/README.md: sha256:c501c9b7a0aae686a747cf6275def5b390cbca5f08e5bbd6f09ab9cf009d48e9
     .claude/skills/operating-tradingview-charts/references/self-evolution-profile.md: sha256:13dcf9041ce8b9bd01a4d00fad81955d4ad58f2bae4f916ed633d2f67cc6e0ed
     .claude/skills/operating-tradingview-charts/scripts/batch_update_price_levels.py: sha256:ac8c718889686133f69c278e4f491c6441a80385015b119bdfddda41a48cc8e8
     .claude/skills/operating-tradingview-charts/scripts/pine_source_reader.py: sha256:d43050dc260b879c8c7e6fc1c9dc05c0637254bccf772131331b654e44a7cd0b
-    .claude/skills/operating-tradingview-charts/scripts/tv_create_alerts.py: sha256:72530c25c5cc562274192aca85de6c8a779b0392c1f47775d82ad00ffee04efe
-    .claude/skills/operating-tradingview-charts/scripts/tv_draw.py: sha256:95fd73e370b215d736d3ce52ac8351fb7c8e7ef36386d40098a0f1211f9f6779
-    .claude/skills/operating-tradingview-charts/scripts/tv_list_alerts.py: sha256:4fae0a31184b976d89465c1832ebdb34e5d9dbe70190675d54a374f9a712fbc8
+    .claude/skills/operating-tradingview-charts/scripts/tv_create_alerts.py: sha256:fa7729775072fcd98162e76582d6407c72a19470b565fae8b16815599d054db2
+    .claude/skills/operating-tradingview-charts/scripts/tv_draw.py: sha256:272d118d580c4a0fd15d7938395dcd45c7cfd2e050c8571ba6e3cc7de3ed664a
+    .claude/skills/operating-tradingview-charts/scripts/tv_list_alerts.py: sha256:e796281380506b1c1ed325e6f735e53402b82b833ff69458c729f96e2b9ff40a
     .claude/skills/operating-tradingview-charts/scripts/tv_manage_indicators.py: sha256:ed74c6fcf93f42e2da463eb39d924262b8f0d067f536535db983041de3cd6e5b
     .claude/skills/operating-tradingview-charts/scripts/tv_pine_inject.py: sha256:10cc6196db9636a01b37549dc765f675f5f54487ceec01c30f851eb936e1fe2d
     .claude/skills/operating-tradingview-charts/scripts/tv_pine_manager.py: sha256:ad867c9ecd67fc79af6c3dd17bc5c0cb25eca3da3bdef5044ca1f2e7cf36deab
     .claude/skills/operating-tradingview-charts/scripts/tv_quote.py: sha256:ab6c55e519b8d3c4dba1946162ee52767579eee62c3fb8d905b075e6a676f4e9
     .claude/skills/operating-tradingview-charts/scripts/tv_thesis_overlay.py: sha256:36cfe9b1b8962ff8e29a1f6f04cb55829cbb5ecb0c43c6e432c216608c939f14
     .claude/skills/operating-tradingview-charts/tests/test_batch_update_price_levels.py: sha256:a5b4c55093eebff4c8aadb1fbcbd2ed806725e740e9b42bd207baa0db60fdf7c
-    .claude/skills/operating-tradingview-charts/tests/test_pine_source_reader.py: sha256:6159566ec62c7bb2fb81e97207291772db5748ee4abb8dc4e2a92a732a1cab6e
+    .claude/skills/operating-tradingview-charts/tests/test_pine_source_reader.py: sha256:e33d0e800fa30beb2c8e39ceada954c5ece266fff2cbfb5b3eb2758659b7bf72
     .claude/skills/operating-tradingview-charts/tests/test_tv_alert_reconcile.py: sha256:72946401fcd56ef11a6b6aee111b657e5209828c727e3ce26c516d7648d0fe5c
     .claude/skills/operating-tradingview-charts/tests/test_tv_create_alerts.py: sha256:1cc7283080be2c695920112fea4212f2cf558374273c71154bc5260815a113ec
     .claude/skills/operating-tradingview-charts/tests/test_tv_list_alerts.py: sha256:c50ba17854d7e500b9d06ad32163d067839b926b356691d7d10c31e72b538fa5
@@ -1006,25 +1006,25 @@ dependencies:
     .claude/skills/operating-tradingview-charts/tests/test_tv_pine_manager.py: sha256:f780d6eb5c1effc181346a60b21ba702c8e3ab145eea4777551e3f7134fd2b11
     .claude/skills/operating-tradingview-charts/tests/test_tv_thesis_overlay.py: sha256:92f57688dadf962beda9d32ed650cb034180d907cc6470f08b86c4dbbfa8e6ea
     .claude/skills/trading-via-tradingview/SKILL.md: sha256:2df1c96c200a72dbb72248349f37f23f41ce6b873a4d2a5ccbed40e31918382b
-    .claude/skills/trading-via-tradingview/evals/evals.json: sha256:c28ec6f2fb7a10eb0dce6f87fdb03946d6c94aae04930125054a3e271ddf1edd
+    .claude/skills/trading-via-tradingview/evals/evals.json: sha256:59b97a4150fb9f19545c0e8cd7435ef1c84f337b8cab078d897274e8d9a56b80
     .claude/skills/trading-via-tradingview/references/modes/cancel-order.md: sha256:a54f60821ab32a1be2275d0bba5ceb5cd265ccd6ccdbddbf4754e3dc2e574133
-    .claude/skills/trading-via-tradingview/references/modes/get-orders.md: sha256:c8d389dd0dabfa1c16e2f64c6fa908716392959c8b14e42587d471915a4d5232
+    .claude/skills/trading-via-tradingview/references/modes/get-orders.md: sha256:77828721b594db57ae183ab5aa1edcdd3e8a31f2fcfb1454c8bfbe180bfc2f28
     .claude/skills/trading-via-tradingview/references/modes/manage-watchlists.md: sha256:6b0890e9aca271d8392210d9ce0034a72339f35fd4e4689cdfbb91b52a4c365a
     .claude/skills/trading-via-tradingview/references/modes/modify-order.md: sha256:2805192c79280f4971fac2d90fdf25010b6ec26c132c65866473cdffe7c43cec
     .claude/skills/trading-via-tradingview/references/modes/place-order.md: sha256:f6efd65434c442cdb00ece86916c7ac66f2a6b9b5ebd412dc3354e2f925f2ce8
-    .claude/skills/trading-via-tradingview/references/modes/portfolio-sync.md: sha256:7a95aec3a64c85568222ef791a044b8fa214f2da9d1dce483e67d7f1bf80dd3f
-    .claude/skills/trading-via-tradingview/references/modes/price-refresh.md: sha256:370eaef5a4dc755a118e5e66ced0e5844b5c25bd8d7dfb6295aa7834d0a24381
+    .claude/skills/trading-via-tradingview/references/modes/portfolio-sync.md: sha256:2549e5bcdb91cf9bbc56575f9650f3441466657e28282a77516d8de42f5dca0b
+    .claude/skills/trading-via-tradingview/references/modes/price-refresh.md: sha256:e68fe2e99911d5f6e1568517969408761cfcaa3a6d20ed6e9ebcd848a6e76eeb
     .claude/skills/trading-via-tradingview/references/tradingview-ui-reading.md: sha256:9903f94322f72509dfe27079ecf274b2317c1a19f5869a697c7ab8610de20580
-    .claude/skills/trading-via-tradingview/scripts/tv_cancel_order.py: sha256:c10b6d97eeb36c5ce6efd1598529a537854e536770eed22fec24030113959cf2
-    .claude/skills/trading-via-tradingview/scripts/tv_get_orders.py: sha256:396d1b9958c5670d27d4c17dc70b66711393fdd20fa0d8dfef9e25e2093e63ef
-    .claude/skills/trading-via-tradingview/scripts/tv_modify_order.py: sha256:d7de2270c50949b52c41439c9bcd0d5b1dbcf00f03133c5457d84c451d4c6d47
-    .claude/skills/trading-via-tradingview/scripts/tv_trades_import.py: sha256:f2f1b3f7133eebf07b5867578c549fcadc72bdd9657ccf712af34d9a93074d46
-    .claude/skills/trading-via-tradingview/scripts/watchlist_manager.py: sha256:52b683132959913679c0599541258d68528fb3c94620660ef34ec42af0971bf7
+    .claude/skills/trading-via-tradingview/scripts/tv_cancel_order.py: sha256:d22cfb33a230babebeb67743fca2803608c95de34b39fb61a84ead3564c7ce4a
+    .claude/skills/trading-via-tradingview/scripts/tv_get_orders.py: sha256:689e1be333a54b3ad1c82e03a67a9eff4fffc8b94300f21679f89e4b59cb2fbe
+    .claude/skills/trading-via-tradingview/scripts/tv_modify_order.py: sha256:d5e89928670039d2301cea01255972aee2edd9d08709e1f78fc2647be895b3c8
+    .claude/skills/trading-via-tradingview/scripts/tv_trades_import.py: sha256:087efc17ff7759db047a037a28e9b5ff7ef52fddc9abe46fbe0325a01af446d6
+    .claude/skills/trading-via-tradingview/scripts/watchlist_manager.py: sha256:654f5143781fa21587ed76dfac5a65622c759ee6e6e87fe4b1964bb6b34bbecb
     .claude/skills/trading-via-tradingview/tests/test_tv_trades_import.py: sha256:9bfb6c0f9d34738a93b8e802eca5e986d921f285c7793dedcadeebd56e3fff4f
     .claude/skills/trading-via-tradingview/tests/test_watchlist_manager.py: sha256:d4346b4a9eb973e769fc7dbbb885596c8d2381ec4baf08fe503165a1a1c81e59
   source: local
   local_path: ./plugins/tradingview
-  content_hash: sha256:9a8cc578cd9df99efce15a1757323d273da53d43ee11b7fdc764f66cda0065c5
+  content_hash: sha256:4d646686b8a0bc433fef6d68c72d70f353c2cd78fdeab5d619c2b19e77b8265d
   package_targets:
   - agent-skills
   - claude
@@ -1047,7 +1047,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:46fa28eefe50ccbf800534e35200b46dfee354df9814a099cc899bba3b4f7e46
+  content_hash: sha256:616917b980f896b9422132a60da2986945a0e871de943cfd8aff9a943a65074b
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/analyzing-charts/assets/templates/ta_thesis_template.md
@@ -1065,7 +1065,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:2f71f82cadef25a5ac2ab148edc75b63053c99c496e83a5b7a012795a8e17b11
+  content_hash: sha256:6866d8479c33628ea8fe1fa17a7231162e8cb25f2e7842ba8e0c7b952a343c1c
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/analyzing-charts/references/modes/ta-daily-sweep.md
@@ -1074,7 +1074,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:9fdd2549ca495ecfe3d781fa67921696172ff5b04fa1a4c6605427e369ec709e
+  content_hash: sha256:e700f737496eead504e0b263d947625ebab185b0e3b96ac27de724f88133e4ff
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/analyzing-charts/references/modes/ta-red-team.md
@@ -1236,7 +1236,7 @@ deployments:
   owners:
   - ./plugins/toolkit-manager
   active_owner: ./plugins/toolkit-manager
-  content_hash: sha256:ff8fe7d4ad1aecf7c48c2aaebc71025393e025b121abd6534d342a85f6d09510
+  content_hash: sha256:ccc3eaee8b21aac1dbea418ff99a22768cd8b30dac3e97f58024078d66274282
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/managing-the-toolkit/references/data-architecture/sql/01_intelligence_ledger_schema.sql
@@ -1290,7 +1290,7 @@ deployments:
   owners:
   - ./plugins/toolkit-manager
   active_owner: ./plugins/toolkit-manager
-  content_hash: sha256:bcc461d556dc24a9860d17ef27da8e0bb6eef56dd4e0b46d9f648dba5144f37a
+  content_hash: sha256:5b289625b2cb4f198d25d28a6e8e635be1802ce91a0bdbd6100b9292ab4bd724
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/managing-the-toolkit/references/modes/run-app.md
@@ -1434,7 +1434,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:b0dae7b3214213701b7a7c190c79fed2d3867b5bcd4fcb83bcc9bfe54bf0bda9
+  content_hash: sha256:4ddd5d0048fe79847c82de173ccde785d51f606487ea4ed757b5fcf77e250a65
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/operating-tradingview-charts/assets/pinescript-indicators/ai-ta-levels.pine
@@ -1533,7 +1533,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:b23e3a616bb4a9faa3395c4c267e72f8862945a323de2f7577aca7b664774b78
+  content_hash: sha256:1f208e7a0ca1d6f7dde9dc7d01944f8e18822f2cfc973c9d82f83bae7b7cb2e9
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/operating-tradingview-charts/references/PineScript_Agent_Skill_Rules.md
@@ -1578,7 +1578,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:31a3830eeb845f26e2037075584c5925cb0a0c9feaa71ba2229f659c7dc1c7a9
+  content_hash: sha256:fa1d8d46eb2d42bb26fbe19e4f8c4f3e4e44b03c0a37bee2dea90c7b13a737c3
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/operating-tradingview-charts/references/modes/add-indicator.md
@@ -1587,7 +1587,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:aeaf313becc2e95bd08dfa5965d1cf5b52e6f457349573b004eeb70d7e5099bd
+  content_hash: sha256:5417faa9d80dfc38a5171c937a03c6e8f53d751a8e14a2905b66ea99274d713c
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/operating-tradingview-charts/references/modes/alert-list.md
@@ -1596,7 +1596,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:784ec7c972486c43d36da47d349bab619090d8d6208687aa654da4630c94b490
+  content_hash: sha256:1367beed6f560a7bb8525976598f5823b213b45cb443cf7945c5feac8e45baf7
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/operating-tradingview-charts/references/modes/alert-reconcile.md
@@ -1614,7 +1614,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:0e785197b160ede0026327e0f72859b80750032982ed73e0a3d96882bbc0b1c6
+  content_hash: sha256:7ad4c594a675d6b62919b0bdbb6ab0671e5640a905c0d81f3086c322c29ba406
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/operating-tradingview-charts/references/modes/author-pine-script.md
@@ -1641,7 +1641,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:80ef92e1ceb18a677b2873d6af2d532875a7c4cb5171bda1b612592cb2687f0c
+  content_hash: sha256:b6f775cd63be9bb36e353e99518711a039a53e3bf1e94ad3b14fc22d933a0440
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/operating-tradingview-charts/references/modes/change-type.md
@@ -1650,7 +1650,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:6bbfd16cce60e3f07eb6371c2e79b61e398829a0def806c6bffd4fe03a3a1f4e
+  content_hash: sha256:82531bd09cb11e2b6bd4b8c5af9df1483e3b7517c4c4715c44c7e6c05a4b2906
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/operating-tradingview-charts/references/modes/chart-setup.md
@@ -1713,7 +1713,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:2df02fadcb514d6ff3a08f488b7a76f94e8e65d920403a10b6b31a7e319fee67
+  content_hash: sha256:764216dc426dbbf3b96260db1a97bfaed2193632ddc74bfc8af1d1ff20f67af9
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/operating-tradingview-charts/references/modes/thesis-overlay.md
@@ -1776,7 +1776,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:72530c25c5cc562274192aca85de6c8a779b0392c1f47775d82ad00ffee04efe
+  content_hash: sha256:fa7729775072fcd98162e76582d6407c72a19470b565fae8b16815599d054db2
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/operating-tradingview-charts/scripts/tv_draw.py
@@ -1785,7 +1785,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:95fd73e370b215d736d3ce52ac8351fb7c8e7ef36386d40098a0f1211f9f6779
+  content_hash: sha256:272d118d580c4a0fd15d7938395dcd45c7cfd2e050c8571ba6e3cc7de3ed664a
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/operating-tradingview-charts/scripts/tv_list_alerts.py
@@ -1794,7 +1794,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:4fae0a31184b976d89465c1832ebdb34e5d9dbe70190675d54a374f9a712fbc8
+  content_hash: sha256:e796281380506b1c1ed325e6f735e53402b82b833ff69458c729f96e2b9ff40a
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/operating-tradingview-charts/scripts/tv_manage_indicators.py
@@ -1857,7 +1857,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:6159566ec62c7bb2fb81e97207291772db5748ee4abb8dc4e2a92a732a1cab6e
+  content_hash: sha256:e33d0e800fa30beb2c8e39ceada954c5ece266fff2cbfb5b3eb2758659b7bf72
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/operating-tradingview-charts/tests/test_tv_alert_reconcile.py
@@ -1929,7 +1929,7 @@ deployments:
   owners:
   - ./plugins/portfolio-advisor
   active_owner: ./plugins/portfolio-advisor
-  content_hash: sha256:2fc60c02043e4313ab9463556cda0c1c7a6930110da433b02c022d893321d7ee
+  content_hash: sha256:c2305eb41ff51b054942dcf0f18dbbd8d32a931ffab45f12e2aa18e541ee76a6
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/running-portfolio-reviews/assets/templates/daily_report.md.template
@@ -1992,7 +1992,7 @@ deployments:
   owners:
   - ./plugins/portfolio-advisor
   active_owner: ./plugins/portfolio-advisor
-  content_hash: sha256:24d62f723c99e6db64be1ccc36ae3d35ac531f9cb287e252f74b79e19e0f406d
+  content_hash: sha256:bad8dcdf305077315171d132018b214fdfac0ee92400a229e63550565b9983a4
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/running-portfolio-reviews/references/evolution-log.md
@@ -2010,7 +2010,7 @@ deployments:
   owners:
   - ./plugins/portfolio-advisor
   active_owner: ./plugins/portfolio-advisor
-  content_hash: sha256:e984562ea5cfdd4c93492318726bd15c6cc5e68559603b395ef3b4c1d97f5bf3
+  content_hash: sha256:0c4f0646ff3ba772efe2a768eb9dc4a160bc5181e0637f1bf79c852a89efe59d
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/running-portfolio-reviews/references/modes/external-review.md
@@ -2028,7 +2028,7 @@ deployments:
   owners:
   - ./plugins/portfolio-advisor
   active_owner: ./plugins/portfolio-advisor
-  content_hash: sha256:b854ca9c3efa90e5e1e05fcf57923d708e6f85e85d30eef20415fbf5595f0a1f
+  content_hash: sha256:bc8925f52ffb794797c48c9ebc7e264eee42eec419c40a2f6e0432365242d42f
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/running-portfolio-reviews/references/modes/weekly-review.md
@@ -2037,7 +2037,7 @@ deployments:
   owners:
   - ./plugins/portfolio-advisor
   active_owner: ./plugins/portfolio-advisor
-  content_hash: sha256:ec8ad194b73b404953c76513a9268ec7e7a80a0881ef785ca8722312671f87b5
+  content_hash: sha256:a5043dbe874ceb60e931384769e0c43c21c03500b85b27f068eae058ff542b5b
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/running-portfolio-reviews/references/news-sweep-model-assessment.md
@@ -2289,7 +2289,7 @@ deployments:
   owners:
   - ./plugins/portfolio-advisor
   active_owner: ./plugins/portfolio-advisor
-  content_hash: sha256:1e289408ffa36175b2121cc7f25b60152ce1a52ffeb969c83cd1907d6233d7e9
+  content_hash: sha256:ca8d815cd72c8b0229766ca0f452f055908db1090a9a3bc673025075f5e2dc64
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/setting-portfolio-targets/references/modes/thesis-review.md
@@ -2640,7 +2640,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:c28ec6f2fb7a10eb0dce6f87fdb03946d6c94aae04930125054a3e271ddf1edd
+  content_hash: sha256:59b97a4150fb9f19545c0e8cd7435ef1c84f337b8cab078d897274e8d9a56b80
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/trading-via-tradingview/references/modes/cancel-order.md
@@ -2658,7 +2658,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:c8d389dd0dabfa1c16e2f64c6fa908716392959c8b14e42587d471915a4d5232
+  content_hash: sha256:77828721b594db57ae183ab5aa1edcdd3e8a31f2fcfb1454c8bfbe180bfc2f28
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/trading-via-tradingview/references/modes/manage-watchlists.md
@@ -2667,7 +2667,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:cee54d2de1f0885704d17c9c4213eaf979f850b9e0e6c97e163b80630247ebcf
+  content_hash: sha256:6b0890e9aca271d8392210d9ce0034a72339f35fd4e4689cdfbb91b52a4c365a
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/trading-via-tradingview/references/modes/modify-order.md
@@ -2694,7 +2694,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:7a95aec3a64c85568222ef791a044b8fa214f2da9d1dce483e67d7f1bf80dd3f
+  content_hash: sha256:2549e5bcdb91cf9bbc56575f9650f3441466657e28282a77516d8de42f5dca0b
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/trading-via-tradingview/references/modes/price-refresh.md
@@ -2703,7 +2703,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:370eaef5a4dc755a118e5e66ced0e5844b5c25bd8d7dfb6295aa7834d0a24381
+  content_hash: sha256:e68fe2e99911d5f6e1568517969408761cfcaa3a6d20ed6e9ebcd848a6e76eeb
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/trading-via-tradingview/references/tradingview-ui-reading.md
@@ -2721,7 +2721,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:c10b6d97eeb36c5ce6efd1598529a537854e536770eed22fec24030113959cf2
+  content_hash: sha256:d22cfb33a230babebeb67743fca2803608c95de34b39fb61a84ead3564c7ce4a
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/trading-via-tradingview/scripts/tv_get_orders.py
@@ -2730,7 +2730,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:396d1b9958c5670d27d4c17dc70b66711393fdd20fa0d8dfef9e25e2093e63ef
+  content_hash: sha256:689e1be333a54b3ad1c82e03a67a9eff4fffc8b94300f21679f89e4b59cb2fbe
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/trading-via-tradingview/scripts/tv_modify_order.py
@@ -2739,7 +2739,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:d7de2270c50949b52c41439c9bcd0d5b1dbcf00f03133c5457d84c451d4c6d47
+  content_hash: sha256:d5e89928670039d2301cea01255972aee2edd9d08709e1f78fc2647be895b3c8
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/trading-via-tradingview/scripts/tv_trades_import.py
@@ -2748,7 +2748,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:f2f1b3f7133eebf07b5867578c549fcadc72bdd9657ccf712af34d9a93074d46
+  content_hash: sha256:087efc17ff7759db047a037a28e9b5ff7ef52fddc9abe46fbe0325a01af446d6
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/trading-via-tradingview/scripts/watchlist_manager.py
@@ -2757,7 +2757,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:52b683132959913679c0599541258d68528fb3c94620660ef34ec42af0971bf7
+  content_hash: sha256:654f5143781fa21587ed76dfac5a65622c759ee6e6e87fe4b1964bb6b34bbecb
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/trading-via-tradingview/tests/test_tv_trades_import.py
@@ -2793,7 +2793,7 @@ deployments:
   owners:
   - ./plugins/questrade
   active_owner: ./plugins/questrade
-  content_hash: sha256:8d388f5fda05eac148d2ed4551e5ef5edfa5c6cc3860c62351bc689b6bbaa3c8
+  content_hash: sha256:0dd5c5aaaebc3c33785d473e1c1ade59d7696f794ef7b4469504daf9ea5bb73f
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/trading-with-questrade/evals/evals.json
@@ -2811,7 +2811,7 @@ deployments:
   owners:
   - ./plugins/questrade
   active_owner: ./plugins/questrade
-  content_hash: sha256:1fd50ab8caf0e97af4f9adf8805f9d2c80c8a398bd7853426f11a311076b5b7c
+  content_hash: sha256:e19213cc29fb0d7804c21a68831f2291e930c414b4b308f3e3e54c6818141133
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/trading-with-questrade/references/modes/norberts-gambit.md
@@ -2829,7 +2829,7 @@ deployments:
   owners:
   - ./plugins/questrade
   active_owner: ./plugins/questrade
-  content_hash: sha256:86a2bbe700db9224fae2827cd97a0b5716514b6f566b92cb31f9803b0299925c
+  content_hash: sha256:1ecd9e430944d29cacffdefff38b3b40691e67ecfe3540799bafaf2926bf2c5c
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/trading-with-questrade/references/norberts-gambit-questrade.md
@@ -2856,7 +2856,7 @@ deployments:
   owners:
   - ./plugins/portfolio-advisor
   active_owner: ./plugins/portfolio-advisor
-  content_hash: sha256:76f92e24e8a16b6586e3b8aada960f43f7490daffe1b1b8535317c1536631672
+  content_hash: sha256:25ee814c37c93feb6e1cf585413b78d2982e6c71fff59e8020b0c96c155cb75e
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/valuing-investments/assets/templates/etf_analysis_template.json
@@ -3054,7 +3054,7 @@ deployments:
   owners:
   - ./plugins/portfolio-advisor
   active_owner: ./plugins/portfolio-advisor
-  content_hash: sha256:25062c5c0ae70747d86759c28d20f8b1a2859b4211e5853a239fba77ce834a5b
+  content_hash: sha256:a3ec971414472617f55344741eab388e0f289c3be0b4c9d7900c1482676efd46
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/valuing-investments/references/modes/stock-intake.md
@@ -3063,7 +3063,7 @@ deployments:
   owners:
   - ./plugins/portfolio-advisor
   active_owner: ./plugins/portfolio-advisor
-  content_hash: sha256:ad7813f7e492a088cc9ddd19b15cabcd0346af92549dbaf00499a307caa082ac
+  content_hash: sha256:c9d776566b73b9e36333796178d1fdf7f4f4bf48109d416be7b2cd2585c93581
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/valuing-investments/references/modes/update-analysis.md
@@ -3072,7 +3072,7 @@ deployments:
   owners:
   - ./plugins/portfolio-advisor
   active_owner: ./plugins/portfolio-advisor
-  content_hash: sha256:4387c9640a4dd9dff7f46865210e71ef614feb28f69761bd6bdb59597db71024
+  content_hash: sha256:1da817c56212e5df3dc0b4f8e417fd82f41a0ac47fa2dad08da5fe9a98e19a79
 - kind: project-relative
   target: agent-skills
   value: .agents/skills/valuing-investments/references/perform-stock-valuation-opus-version.md
@@ -3279,7 +3279,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:2defab3234aa81ddca6a0bdda65d46c87e212d4b5271d6466a2c35cb6b65aa76
+  content_hash: sha256:73307b143609ec53584bfe8588f0a13b17280973fe53f8cc757d3f7ad405388b
 - kind: project-relative
   target: claude
   value: .claude/agents/thesis-review-agent.md
@@ -3306,7 +3306,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:3fcb82c86fb2df4208dc862aa5ca0f7321a2b44f46fd1875f76f6f9dcca9e324
+  content_hash: sha256:616917b980f896b9422132a60da2986945a0e871de943cfd8aff9a943a65074b
 - kind: project-relative
   target: claude
   value: .claude/skills/analyzing-charts/assets/templates/ta_thesis_template.md
@@ -3324,7 +3324,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:2f71f82cadef25a5ac2ab148edc75b63053c99c496e83a5b7a012795a8e17b11
+  content_hash: sha256:6866d8479c33628ea8fe1fa17a7231162e8cb25f2e7842ba8e0c7b952a343c1c
 - kind: project-relative
   target: claude
   value: .claude/skills/analyzing-charts/references/modes/ta-daily-sweep.md
@@ -3333,7 +3333,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:9fdd2549ca495ecfe3d781fa67921696172ff5b04fa1a4c6605427e369ec709e
+  content_hash: sha256:e700f737496eead504e0b263d947625ebab185b0e3b96ac27de724f88133e4ff
 - kind: project-relative
   target: claude
   value: .claude/skills/analyzing-charts/references/modes/ta-red-team.md
@@ -3495,7 +3495,7 @@ deployments:
   owners:
   - ./plugins/toolkit-manager
   active_owner: ./plugins/toolkit-manager
-  content_hash: sha256:ff8fe7d4ad1aecf7c48c2aaebc71025393e025b121abd6534d342a85f6d09510
+  content_hash: sha256:ccc3eaee8b21aac1dbea418ff99a22768cd8b30dac3e97f58024078d66274282
 - kind: project-relative
   target: claude
   value: .claude/skills/managing-the-toolkit/references/data-architecture/sql/01_intelligence_ledger_schema.sql
@@ -3549,7 +3549,7 @@ deployments:
   owners:
   - ./plugins/toolkit-manager
   active_owner: ./plugins/toolkit-manager
-  content_hash: sha256:bcc461d556dc24a9860d17ef27da8e0bb6eef56dd4e0b46d9f648dba5144f37a
+  content_hash: sha256:5b289625b2cb4f198d25d28a6e8e635be1802ce91a0bdbd6100b9292ab4bd724
 - kind: project-relative
   target: claude
   value: .claude/skills/managing-the-toolkit/references/modes/run-app.md
@@ -3693,7 +3693,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:b0dae7b3214213701b7a7c190c79fed2d3867b5bcd4fcb83bcc9bfe54bf0bda9
+  content_hash: sha256:4ddd5d0048fe79847c82de173ccde785d51f606487ea4ed757b5fcf77e250a65
 - kind: project-relative
   target: claude
   value: .claude/skills/operating-tradingview-charts/assets/pinescript-indicators/ai-ta-levels.pine
@@ -3792,7 +3792,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:b23e3a616bb4a9faa3395c4c267e72f8862945a323de2f7577aca7b664774b78
+  content_hash: sha256:1f208e7a0ca1d6f7dde9dc7d01944f8e18822f2cfc973c9d82f83bae7b7cb2e9
 - kind: project-relative
   target: claude
   value: .claude/skills/operating-tradingview-charts/references/PineScript_Agent_Skill_Rules.md
@@ -3837,7 +3837,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:ce9f2d8cd8628176389924dd8e37c03205d10e168756ef4b49dd721ca2441d32
+  content_hash: sha256:fa1d8d46eb2d42bb26fbe19e4f8c4f3e4e44b03c0a37bee2dea90c7b13a737c3
 - kind: project-relative
   target: claude
   value: .claude/skills/operating-tradingview-charts/references/modes/add-indicator.md
@@ -3846,7 +3846,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:aeaf313becc2e95bd08dfa5965d1cf5b52e6f457349573b004eeb70d7e5099bd
+  content_hash: sha256:5417faa9d80dfc38a5171c937a03c6e8f53d751a8e14a2905b66ea99274d713c
 - kind: project-relative
   target: claude
   value: .claude/skills/operating-tradingview-charts/references/modes/alert-list.md
@@ -3855,7 +3855,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:784ec7c972486c43d36da47d349bab619090d8d6208687aa654da4630c94b490
+  content_hash: sha256:1367beed6f560a7bb8525976598f5823b213b45cb443cf7945c5feac8e45baf7
 - kind: project-relative
   target: claude
   value: .claude/skills/operating-tradingview-charts/references/modes/alert-reconcile.md
@@ -3873,7 +3873,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:0e785197b160ede0026327e0f72859b80750032982ed73e0a3d96882bbc0b1c6
+  content_hash: sha256:7ad4c594a675d6b62919b0bdbb6ab0671e5640a905c0d81f3086c322c29ba406
 - kind: project-relative
   target: claude
   value: .claude/skills/operating-tradingview-charts/references/modes/author-pine-script.md
@@ -3900,7 +3900,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:80ef92e1ceb18a677b2873d6af2d532875a7c4cb5171bda1b612592cb2687f0c
+  content_hash: sha256:b6f775cd63be9bb36e353e99518711a039a53e3bf1e94ad3b14fc22d933a0440
 - kind: project-relative
   target: claude
   value: .claude/skills/operating-tradingview-charts/references/modes/change-type.md
@@ -3909,7 +3909,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:6bbfd16cce60e3f07eb6371c2e79b61e398829a0def806c6bffd4fe03a3a1f4e
+  content_hash: sha256:82531bd09cb11e2b6bd4b8c5af9df1483e3b7517c4c4715c44c7e6c05a4b2906
 - kind: project-relative
   target: claude
   value: .claude/skills/operating-tradingview-charts/references/modes/chart-setup.md
@@ -3972,7 +3972,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:2df02fadcb514d6ff3a08f488b7a76f94e8e65d920403a10b6b31a7e319fee67
+  content_hash: sha256:764216dc426dbbf3b96260db1a97bfaed2193632ddc74bfc8af1d1ff20f67af9
 - kind: project-relative
   target: claude
   value: .claude/skills/operating-tradingview-charts/references/modes/thesis-overlay.md
@@ -4035,7 +4035,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:72530c25c5cc562274192aca85de6c8a779b0392c1f47775d82ad00ffee04efe
+  content_hash: sha256:fa7729775072fcd98162e76582d6407c72a19470b565fae8b16815599d054db2
 - kind: project-relative
   target: claude
   value: .claude/skills/operating-tradingview-charts/scripts/tv_draw.py
@@ -4044,7 +4044,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:95fd73e370b215d736d3ce52ac8351fb7c8e7ef36386d40098a0f1211f9f6779
+  content_hash: sha256:272d118d580c4a0fd15d7938395dcd45c7cfd2e050c8571ba6e3cc7de3ed664a
 - kind: project-relative
   target: claude
   value: .claude/skills/operating-tradingview-charts/scripts/tv_list_alerts.py
@@ -4053,7 +4053,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:4fae0a31184b976d89465c1832ebdb34e5d9dbe70190675d54a374f9a712fbc8
+  content_hash: sha256:e796281380506b1c1ed325e6f735e53402b82b833ff69458c729f96e2b9ff40a
 - kind: project-relative
   target: claude
   value: .claude/skills/operating-tradingview-charts/scripts/tv_manage_indicators.py
@@ -4116,7 +4116,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:6159566ec62c7bb2fb81e97207291772db5748ee4abb8dc4e2a92a732a1cab6e
+  content_hash: sha256:e33d0e800fa30beb2c8e39ceada954c5ece266fff2cbfb5b3eb2758659b7bf72
 - kind: project-relative
   target: claude
   value: .claude/skills/operating-tradingview-charts/tests/test_tv_alert_reconcile.py
@@ -4251,7 +4251,7 @@ deployments:
   owners:
   - ./plugins/portfolio-advisor
   active_owner: ./plugins/portfolio-advisor
-  content_hash: sha256:24d62f723c99e6db64be1ccc36ae3d35ac531f9cb287e252f74b79e19e0f406d
+  content_hash: sha256:bad8dcdf305077315171d132018b214fdfac0ee92400a229e63550565b9983a4
 - kind: project-relative
   target: claude
   value: .claude/skills/running-portfolio-reviews/references/evolution-log.md
@@ -4899,7 +4899,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:c28ec6f2fb7a10eb0dce6f87fdb03946d6c94aae04930125054a3e271ddf1edd
+  content_hash: sha256:59b97a4150fb9f19545c0e8cd7435ef1c84f337b8cab078d897274e8d9a56b80
 - kind: project-relative
   target: claude
   value: .claude/skills/trading-via-tradingview/references/modes/cancel-order.md
@@ -4917,7 +4917,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:c8d389dd0dabfa1c16e2f64c6fa908716392959c8b14e42587d471915a4d5232
+  content_hash: sha256:77828721b594db57ae183ab5aa1edcdd3e8a31f2fcfb1454c8bfbe180bfc2f28
 - kind: project-relative
   target: claude
   value: .claude/skills/trading-via-tradingview/references/modes/manage-watchlists.md
@@ -4953,7 +4953,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:7a95aec3a64c85568222ef791a044b8fa214f2da9d1dce483e67d7f1bf80dd3f
+  content_hash: sha256:2549e5bcdb91cf9bbc56575f9650f3441466657e28282a77516d8de42f5dca0b
 - kind: project-relative
   target: claude
   value: .claude/skills/trading-via-tradingview/references/modes/price-refresh.md
@@ -4962,7 +4962,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:370eaef5a4dc755a118e5e66ced0e5844b5c25bd8d7dfb6295aa7834d0a24381
+  content_hash: sha256:e68fe2e99911d5f6e1568517969408761cfcaa3a6d20ed6e9ebcd848a6e76eeb
 - kind: project-relative
   target: claude
   value: .claude/skills/trading-via-tradingview/references/tradingview-ui-reading.md
@@ -4980,7 +4980,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:c10b6d97eeb36c5ce6efd1598529a537854e536770eed22fec24030113959cf2
+  content_hash: sha256:d22cfb33a230babebeb67743fca2803608c95de34b39fb61a84ead3564c7ce4a
 - kind: project-relative
   target: claude
   value: .claude/skills/trading-via-tradingview/scripts/tv_get_orders.py
@@ -4989,7 +4989,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:396d1b9958c5670d27d4c17dc70b66711393fdd20fa0d8dfef9e25e2093e63ef
+  content_hash: sha256:689e1be333a54b3ad1c82e03a67a9eff4fffc8b94300f21679f89e4b59cb2fbe
 - kind: project-relative
   target: claude
   value: .claude/skills/trading-via-tradingview/scripts/tv_modify_order.py
@@ -4998,7 +4998,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:d7de2270c50949b52c41439c9bcd0d5b1dbcf00f03133c5457d84c451d4c6d47
+  content_hash: sha256:d5e89928670039d2301cea01255972aee2edd9d08709e1f78fc2647be895b3c8
 - kind: project-relative
   target: claude
   value: .claude/skills/trading-via-tradingview/scripts/tv_trades_import.py
@@ -5007,7 +5007,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:f2f1b3f7133eebf07b5867578c549fcadc72bdd9657ccf712af34d9a93074d46
+  content_hash: sha256:087efc17ff7759db047a037a28e9b5ff7ef52fddc9abe46fbe0325a01af446d6
 - kind: project-relative
   target: claude
   value: .claude/skills/trading-via-tradingview/scripts/watchlist_manager.py
@@ -5016,7 +5016,7 @@ deployments:
   owners:
   - ./plugins/tradingview
   active_owner: ./plugins/tradingview
-  content_hash: sha256:52b683132959913679c0599541258d68528fb3c94620660ef34ec42af0971bf7
+  content_hash: sha256:654f5143781fa21587ed76dfac5a65622c759ee6e6e87fe4b1964bb6b34bbecb
 - kind: project-relative
   target: claude
   value: .claude/skills/trading-via-tradingview/tests/test_tv_trades_import.py
@@ -5506,15 +5506,6 @@ deployments:
 - kind: uri
   target: mcp
   value: questrade
-  runtime: antigravity
-  scope: project
-  owners:
-  - .
-  active_owner: .
-  content_hash: sha256:81ba601bf51860b92d4ebe05c587cc9750be0e0596a559b562a23fa211e83167
-- kind: uri
-  target: mcp
-  value: questrade
   runtime: claude
   scope: project
   owners:
@@ -5539,8 +5530,6 @@ mcp_configs:
     registry: false
     url: https://mcp.questrade.com/v1/brokerage/mcp
 mcp_target_servers:
-  antigravity:
-  - questrade
   claude:
   - questrade
   copilot:

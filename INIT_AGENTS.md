@@ -280,7 +280,7 @@ Questrade support is an optional add-on for people who have a Questrade account.
 
 ### Setup
 
-1. **Install the plugin.** It is already deployed by `apm install --target agent-skills` (Step 2c) with the other three plugins.
+1. **Install the plugin.** It is already deployed by the `apm install` command in Step 2c with the other three plugins.
 2. **Run `/questrade-setup`.** It adds the server (Claude Code: `claude mcp add questrade --url https://mcp.questrade.com/v1/brokerage/mcp`; Codex CLI: `codex mcp add questrade --url ...`; Cursor and VS Code: add a server entry with that URL).
 3. **Sign in.** You must complete the browser sign-in yourself; an agent cannot. If the page afterwards shows a connection error, paste the full address-bar URL back to the agent. No token is stored in the repository.
 4. **Verify.** The agent calls `List Accounts`; it should return your account IDs. The sign-in lasts one session, so every Questrade skill re-checks it and sends you back to `/questrade-setup` when it has expired.
