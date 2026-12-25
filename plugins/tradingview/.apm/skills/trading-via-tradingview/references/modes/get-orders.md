@@ -20,7 +20,7 @@ python3 investment_screener/backend/py_services/place_order.py --list
 
 ## Workflow
 
-1. Check CDP reachability on port 9222.
+1. Check CDP reachability on port 9333.
 2. Scrape Working and Inactive orders from broker panel DOM.
 3. Format order list in Markdown table: `UUID`, `Ticker`, `Side`, `Qty`, `Price`, `Status`.
 

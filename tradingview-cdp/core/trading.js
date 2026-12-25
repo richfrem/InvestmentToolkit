@@ -6,7 +6,7 @@
  *   TradingView's native connected brokerage panel (Broker connected via TV panel) via CDP.
  * 
  * Key Input Dependencies:
- *   None (reads live state from TradingView Desktop on port 9222 via CDP)
+ *   None (reads live state from TradingView Desktop on port 9333 via CDP)
  * 
  * Key Output Dependencies:
  *   - PortfolioAnalysis/screenshots/ (stores generated png screenshots of orders review)

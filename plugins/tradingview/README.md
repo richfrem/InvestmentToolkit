@@ -12,7 +12,7 @@ You must have **TradingView Desktop** installed on your machine.
 
 - Download: https://www.tradingview.com/desktop/
 - macOS install path: `/Applications/TradingView.app`
-- The app must be launched with the `--remote-debugging-port=9222` flag for this plugin to connect. The startup script (`run_investment_toolkit.py`) handles this automatically.
+- The app must be launched with the `--remote-debugging-port=9333` flag for this plugin to connect. The startup script (`run_investment_toolkit.py`) handles this automatically.
 
 ### TradingView Premium subscription (required for real-time data)
 
@@ -50,12 +50,12 @@ python3 investment_screener/backend/py_services/tv_health_check.py
 ```
 Python script
   └─ subprocess → tradingview-cdp/cli.js  (owned, no external MCP server)
-        └─ Chrome DevTools Protocol (localhost:9222)
+        └─ Chrome DevTools Protocol (localhost:9333)
               └─ TradingView Desktop
                     └─ Your Premium real-time feed
 ```
 
-TradingView Desktop is launched at startup with `--remote-debugging-port=9222`. The Python scripts connect to it via the owned Node.js CLI and read the active chart's price and change%.
+TradingView Desktop is launched at startup with `--remote-debugging-port=9333`. The Python scripts connect to it via the owned Node.js CLI and read the active chart's price and change%.
 
 **yfinance is not replaced** — it remains the source for:
 - Historical OHLCV (1w, 1m, YTD, 1y price changes)
@@ -224,11 +224,11 @@ python3 investment_screener/backend/py_services/place_order.py \
 
 ---
 
-## Port 9222 Conflict
+## Port Conflicts
 
-Port 9222 is the standard Chrome DevTools remote debugging port. If Google Chrome or a browser-based tool is already using it, the health check will report port 9222 as "reachable" but CLI calls will fail or time out because the target is Chrome, not TradingView.
+TradingView uses port 9333 (`TV_CDP_PORT` in `.env`). It avoids port 9222, the usual Chrome remote debugging port, and port 9223, used by the Grok news sweep. If another program is already using port 9333, the health check can report the port as "reachable" while CLI calls fail or time out, because the target is not TradingView.
 
-**Fix:** close any app that uses remote Chrome DevTools on port 9222 before launching TradingView, or ensure they don't start together.
+**Fix:** close the other program, or set a different `TV_CDP_PORT` in `.env`, then relaunch TradingView with `python3 investment_screener/backend/py_services/tv_launch.py`.
 
 ---
 

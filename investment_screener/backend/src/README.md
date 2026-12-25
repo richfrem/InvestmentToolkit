@@ -49,7 +49,7 @@ The Node.js backend handles HTTP connections and API routing, but offloads compl
 - **Resilience**: Script timeouts fall back to returning the last successfully cached result with a `stale: true` flag.
 
 ### 2. Multi-Account Broker Snapshot Waterfall
-The `BrokerSyncService.ts` queries the active TradingView CDP session center (listening on port 9222) to fetch live positions. If TradingView is unreachable, it defaults back to local caching. Authoritative equity totals are preserved across operations to prevent pricing refreshes from resetting broker balance records.
+The `BrokerSyncService.ts` queries the active TradingView CDP session center (listening on port 9333) to fetch live positions. If TradingView is unreachable, it defaults back to local caching. Authoritative equity totals are preserved across operations to prevent pricing refreshes from resetting broker balance records.
 
 ### 3. Zod-Driven Contract Validation
 Thesis, projection, account-policy and health payloads are validated at both the route and database layers against schemas defined in [`zod-schemas.ts`](file://investment_screener/backend/src/utils/zod-schemas.ts). This ensures type safety and structure consistency across the TypeScript API and Python sub-processes.

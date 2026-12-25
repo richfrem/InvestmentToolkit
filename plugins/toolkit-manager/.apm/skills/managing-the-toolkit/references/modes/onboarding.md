@@ -42,7 +42,7 @@ On a fresh clone the database does not exist yet; the launcher (the [run-app mod
    - Invoke the `portfolio-sync` mode of the `trading-via-tradingview` skill (`/tv-portfolio-sync`) to sync broker positions and executed trades, or `stock-intake` to onboard watchlist tickers. Show the per-account diff and wait for the user's go-ahead before any sync is applied.
 5. **Build DCF baselines (silent batch mode):** for all imported tickers, invoke the `stock-valuation` skills to fetch financials, compute Rule of 40 and Piotroski F-Scores, and compile Bear/Base/Bull DCF scenarios.
 6. **Take a rebuild-from-anything export:** `python3 scripts/sqlite_admin.py export --db domain_model --out <empty folder>` then `python3 scripts/sqlite_admin.py verify-export <folder>`.
-7. **Launch the suite:** run the [run-app mode](run-app.md) (Frontend 5173, Backend API 3001, TradingView CDP 9222).
+7. **Launch the suite:** run the [run-app mode](run-app.md) (Frontend 5173, Backend API 3001, TradingView CDP 9333).
 
 ## Verification
 

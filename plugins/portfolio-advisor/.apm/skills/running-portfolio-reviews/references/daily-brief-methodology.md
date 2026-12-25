@@ -108,7 +108,7 @@ Escalate to `/strategic-review` when:
 ## TA sweep freshness
 
 The brief refreshes the TA sweep (`ta_sweep_batch.py`) when results are older than
-4 hours and TradingView Desktop is reachable on port 9222; otherwise it uses the last
+4 hours and TradingView Desktop is reachable on port 9333; otherwise it uses the last
 saved sweep and reports its age. If the sweep is > 24 hours old while TradingView is
 running, warn that conviction scores are partially stale and offer to re-run it.
 

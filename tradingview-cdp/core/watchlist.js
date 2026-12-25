@@ -6,7 +6,7 @@
  *   by evaluating DOM interactions and dispatches mouse/keyboard events via CDP.
  * 
  * Key Input Dependencies:
- *   None (reads live state from TradingView Desktop on port 9222 via CDP)
+ *   None (reads live state from TradingView Desktop on port 9333 via CDP)
  * 
  * Key Output Dependencies:
  *   None (manipulates the user's active TradingView watchlists in the browser)

@@ -5,7 +5,7 @@
  *   Handles chart and full-window screenshot captures via the Page.captureScreenshot CDP command.
  * 
  * Key Input Dependencies:
- *   None (reads live state from TradingView Desktop on port 9222 via CDP)
+ *   None (reads live state from TradingView Desktop on port 9333 via CDP)
  * 
  * Key Output Dependencies:
  *   - PortfolioAnalysis/screenshots/ (stores generated png screenshots)

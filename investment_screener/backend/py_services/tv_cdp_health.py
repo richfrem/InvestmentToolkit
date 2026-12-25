@@ -25,7 +25,7 @@ the fallback path calls cache_get() for the last-known-good data instead
 of returning nothing.
 
 Key Input Dependencies:
-    - TradingView CDP engine running on localhost:9222
+    - TradingView CDP engine running on localhost:9333
     - tv_client.py for CDP communication
     - tv_launch.py for CDP subprocess spawning
     - Subprocess-based process killing: lsof/netstat output parsing +
@@ -122,7 +122,7 @@ def health_check(timeout: int = 5) -> HealthCheckResult:
     Check TradingView CDP engine health status.
 
     Verifies:
-      1. Port 9222 is open and responding
+      1. Port 9333 is open and responding
       2. Chart read endpoint is responsive
       3. Chrome version is detectable
       4. Captures any errors encountered
@@ -132,7 +132,7 @@ def health_check(timeout: int = 5) -> HealthCheckResult:
 
     Returns:
         HealthCheckResult dict with:
-            - port_open: bool indicating if port 9222 is responding
+            - port_open: bool indicating if port 9333 is responding
             - chart_responsive: bool indicating if chart read succeeds
             - chrome_version: str with Chrome version or "unknown"
             - last_error: str with error message or None
@@ -277,7 +277,7 @@ def run_tv_cdp_subprocess() -> bool:
     """
     Spawn TV CDP subprocess via tv_launch.py.
 
-    Launches TradingView Desktop with --remote-debugging-port=9222
+    Launches TradingView Desktop with --remote-debugging-port=9333
     to re-establish the Chrome debugging protocol connection.
 
     Returns:
@@ -329,7 +329,7 @@ def _kill_chrome_process_on_port(port: int = TV_CDP_PORT) -> bool:
       - Windows: taskkill via netstat
 
     Args:
-        port: Port number to kill (default: 9222)
+        port: Port number to kill (default: 9333)
 
     Returns:
         True if process was killed or port was free, False on error
@@ -449,9 +449,9 @@ def ensure_healthy(max_wait_seconds: int = 30) -> Dict:
       1. Call health_check() to assess current state
       2. If healthy: return early (no-op)
       3. If unhealthy:
-         - Kill Chrome process on port 9222
+         - Kill Chrome process on port 9333
          - Call run_tv_cdp_subprocess() to re-spawn TV CDP
-         - Poll port 9222 for readiness (with timeout)
+         - Poll port 9333 for readiness (with timeout)
          - Call health_check() again to verify recovery
          - On recovery failure: raise exception with context
 

@@ -5,7 +5,7 @@ tv_health_check.py (Python Utility)
 
 Purpose:
     Comprehensive diagnostic health check for TradingView Desktop and the CDP automation engine.
-    Verifies port 9222 connectivity, Node.js CLI responsiveness, npm dependencies,
+    Verifies port 9333 connectivity, Node.js CLI responsiveness, npm dependencies,
     default Pine Script indicator library presence, and domain model SQLite readiness.
 
 Layer: Plugins / TradingView / Scripts

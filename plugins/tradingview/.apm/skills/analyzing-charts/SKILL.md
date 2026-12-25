@@ -27,7 +27,7 @@ Paths starting with `scripts/` or `assets/` are relative to this skill's folder.
 ## Workflow
 
 1. Match the request to a mode and read its mode file.
-2. Run the health check (port 9222 must be open); use the `setup` mode of the `operating-tradingview-charts` skill if it is not.
+2. Run the health check (port 9333 must be open); use the `setup` mode of the `operating-tradingview-charts` skill if it is not.
 3. Read indicator values from the Data Window, then cross-reference DCF fair value and stored levels from `domain_model.sqlite`.
 4. Every price-level thesis passes the red-team review before it is presented.
 

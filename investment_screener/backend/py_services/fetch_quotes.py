@@ -19,7 +19,7 @@ market hours. Instead, bid/ask are derived from the last trade price.
 
 Key Input Dependencies:
     - Tickers passed on the command line (comma-separated)
-    - TradingView Desktop CDP on port 9222 via tv_batch_quotes.py ("TV-Full Watchlist"); optional
+    - TradingView Desktop CDP on port 9333 via tv_batch_quotes.py ("TV-Full Watchlist"); optional
     - yfinance (fallback price, 1-min bar, previous close)
 
 Layer:

@@ -19,7 +19,7 @@
  *   BIG_DAY       |daily %| > 4 — outsized move, needs context
  * 
  * Key Input Dependencies:
- *   None (reads live state from TradingView Desktop on port 9222 via CDP)
+ *   None (reads live state from TradingView Desktop on port 9333 via CDP)
  * 
  * Key Output Dependencies:
  *   None (returns array of diagnostic result objects)

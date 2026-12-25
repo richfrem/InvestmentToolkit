@@ -8,10 +8,10 @@ This directory contains the standalone Node.js automation engine that controls t
 
 ### Prerequisites
 1. **TradingView Desktop** installed and running.
-2. Debugging port opened at port `9222` (default) or specified via `TV_CDP_PORT`:
+2. Debugging port opened at port `9333` (default) or specified via `TV_CDP_PORT`:
    ```bash
    # Launching TradingView with debugging enabled
-   open -a "TradingView" --args --remote-debugging-port=9222
+   open -a "TradingView" --args --remote-debugging-port=9333
    ```
 
 ### Installation

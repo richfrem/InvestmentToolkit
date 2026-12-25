@@ -8,7 +8,7 @@ Creates TradingView price alerts at DCF bear/base/bull scenario targets for port
 
 ## Constraints
 
-- Port 9222 liveness: TradingView Desktop must be running with `--remote-debugging-port=9222`.
+- Port 9333 liveness: TradingView Desktop must be running with `--remote-debugging-port=9333`.
 - Deduplication: Check active alerts before creating new ones to prevent duplicate triggers.
 - Scenario limits: Only create alerts for validated DCF targets (Bear, Base, Bull) from `domain_model.sqlite`.
 

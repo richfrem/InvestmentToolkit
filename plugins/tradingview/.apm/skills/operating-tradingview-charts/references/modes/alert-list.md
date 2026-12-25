@@ -8,7 +8,7 @@ Fetches, analyzes, and lists active TradingView price alerts, saving the snapsho
 
 ## Constraints
 
-- CDP liveness: Requires TradingView Desktop running on port 9222.
+- CDP liveness: Requires TradingView Desktop running on port 9333.
 - Single source of alerts: Persists the alerts to the `alert` table in `domain_model.sqlite` (the offline copy).
 - Read-only query: Does not delete, modify, or trigger alerts.
 
@@ -20,7 +20,7 @@ python3 scripts/tv_list_alerts.py
 
 ## Workflow
 
-1. Verify CDP connection on port 9222.
+1. Verify CDP connection on port 9333.
 2. Execute listing script: `python3 scripts/tv_list_alerts.py`.
 3. Persist the alerts to the `alert` table in `domain_model.sqlite`.
 4. Render formatted Markdown table with columns: `Ticker`, `Price`, `Condition`, `Label/Message`.

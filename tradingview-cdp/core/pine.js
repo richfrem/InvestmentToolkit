@@ -6,7 +6,7 @@
  *   saving scripts to the user's library, and reading open-source Pine Script source files.
  * 
  * Key Input Dependencies:
- *   None (reads live state from TradingView Desktop on port 9222 via CDP)
+ *   None (reads live state from TradingView Desktop on port 9333 via CDP)
  * 
  * Key Output Dependencies:
  *   None (manipulates the user's active TradingView Pine Editor in the browser)

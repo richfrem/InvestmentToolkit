@@ -198,7 +198,7 @@ def run_sync(dry_run: bool = False) -> Dict[str, Any]:
         return {"success": True, "actions": actions, "dry_run": True}
 
     if not is_tv_running():
-        return {"success": False, "error": "TradingView Desktop is not running on debug port 9222"}
+        return {"success": False, "error": "TradingView Desktop is not running on debug port 9333"}
 
     try:
         execute_cdp_sync(actions)

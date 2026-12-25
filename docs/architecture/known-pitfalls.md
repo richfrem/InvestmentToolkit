@@ -23,7 +23,7 @@ In `zod-schemas.ts` use `.nullable().transform(v => v ?? 0)`. Strict `z.number()
 `aiThesis.action` carries `INITIATE|ACCUMULATE|MAINTAIN|TRIM|EXIT|WATCHLIST`. The DCF algorithmic signal lives in `analyticsLog.valuationAction`. Portfolio urgency is recorded in `analyticsLog.portfolioUrgency`. Actions are not limited to BUY/HOLD/SELL.
 
 ### 7. TradingView CDP Single-Ticker Limitation
-`tv_call("quote", sym)` reads whichever ticker is loaded on the **active chart**, regardless of the `sym` argument. Never use it for batch price refreshes (use yfinance). The "TV Live" UI badge indicates port 9222 is reachable, not that TradingView is the batch price feed.
+`tv_call("quote", sym)` reads whichever ticker is loaded on the **active chart**, regardless of the `sym` argument. Never use it for batch price refreshes (use yfinance). The "TV Live" UI badge indicates port 9333 is reachable, not that TradingView is the batch price feed.
 
 ### 8. ETF Dual-Write Persistence
 `persist_etf_analysis.py` writes to `data/etf_analysis/` and `data/projections/`. Both destinations must exist for Dashboard and ETF views.

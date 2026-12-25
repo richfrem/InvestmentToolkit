@@ -72,7 +72,7 @@ node tradingview-cdp/cli.js status
 ```
 
 If TradingView Desktop is not reachable (non-zero exit or error in output):
-> "TradingView Desktop isn't responding on port 9222. I need it running to read live chart data.
+> "TradingView Desktop isn't responding on port 9333. I need it running to read live chart data.
 >
 > Launch it with: `python3 launch_tradingview_with_debugport.py`
 >

@@ -37,7 +37,7 @@ Key Functions:
 Script Dependencies:
     - tradingview-cdp/core/broker_data.js (getOrderHistoryAllAccounts export)
     - investment_screener/backend/py_services/trade_log_import.py (validation, de-duplication, writes)
-    - TradingView Desktop running with --remote-debugging-port=9222
+    - TradingView Desktop running with --remote-debugging-port=9333
 
 Notes:
     The panel's "Update Time" is when the order last changed. For a market order

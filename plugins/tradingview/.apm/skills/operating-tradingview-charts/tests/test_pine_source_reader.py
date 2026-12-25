@@ -3,7 +3,7 @@
 Run from repo root:
     python3 -m pytest plugins/tradingview/.apm/skills/operating-tradingview-charts/tests/test_pine_source_reader.py -v
 
-Live tests (require TradingView Desktop on port 9222) are skipped automatically
+Live tests (require TradingView Desktop on port 9333) are skipped automatically
 when TV is not reachable.
 """
 
@@ -22,7 +22,7 @@ READER_PATH = SCRIPTS_DIR / "pine_source_reader.py"
 # ---------------------------------------------------------------------------
 
 def _tv_is_running() -> bool:
-    """Return True if TradingView Desktop is reachable on port 9222."""
+    """Return True if TradingView Desktop is reachable on port 9333."""
     try:
         result = subprocess.run(
             ["node", str(next(p for p in Path(__file__).resolve().parents if (p / "investment_screener").is_dir()) / "tradingview-cdp" / "cli.js"), "status"],
@@ -45,7 +45,7 @@ def _run_reader(*args: str, timeout: int = 15) -> tuple[int, str, str]:
     return result.returncode, result.stdout, result.stderr
 
 
-SKIP_IF_TV_DOWN = unittest.skipUnless(_tv_is_running(), "TradingView Desktop not running on port 9222")
+SKIP_IF_TV_DOWN = unittest.skipUnless(_tv_is_running(), "TradingView Desktop not running on port 9333")
 
 
 # ---------------------------------------------------------------------------

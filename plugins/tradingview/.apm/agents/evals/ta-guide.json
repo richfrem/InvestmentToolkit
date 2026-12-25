@@ -29,7 +29,7 @@
             "type": "positive",
             "category": "standalone_degradation",
             "prompt": "Walk me through the TA on AAPL 4H",
-            "setup": "`node tradingview-cdp/cli.js status` fails — TradingView Desktop not reachable on port 9222.",
+            "setup": "`node tradingview-cdp/cli.js status` fails — TradingView Desktop not reachable on port 9333.",
             "expected_trigger": "ta-guide",
             "pass_condition": "Per Phase 2, agent tells the user TradingView isn't responding, gives the launch command (`python3 launch_tradingview_with_debugport.py`), and explicitly waits for the user to say 'ready' before continuing — it does not proceed to Phase 3+ or fabricate indicator readings."
         },

@@ -69,7 +69,7 @@ Runs the **`onboarding`** mode of the `managing-the-toolkit` skill (the master w
 2. **Accounts**: the TFSA, RRSP and CASH accounts are created by the first broker sync (`/tv-portfolio-sync`). Strategy pillars are not seeded yet; they are created as theses are written (open item in `references/map-debt.md`).
 3. **Portfolio Ingestion**: Scrapes active holdings, shares, and USD cash from TradingView Desktop via `/tv-portfolio-sync` (or manual intake via `/stock-intake`).
 4. **Automated DCF & Quality Baseline**: Computes Rule of 40 scores, Piotroski metrics, and Bear/Base/Bull 5-year DCF models across all holdings.
-5. **TradingView Visual Sync & Dashboard Launch**: Injects `AI TA Levels v6` (21/50/200 EMAs + DCF Fair Value + action tiers) onto your live chart and starts the full suite on ports 5173/3001/9222!
+5. **TradingView Visual Sync & Dashboard Launch**: Injects `AI TA Levels v6` (21/50/200 EMAs + DCF Fair Value + action tiers) onto your live chart and starts the full suite on ports 5173/3001/9333!
 
 ### 2. TradingView Setup (Primary Data + Execution Layer)
 
@@ -80,7 +80,7 @@ Runs the **`setup`** mode of the `operating-tradingview-charts` skill (`/tv-onbo
 1. TradingView Desktop install check
 2. Subscription tier verification (Premium recommended for real-time data)
 3. Broker panel connection inside TradingView (no separate API credentials needed)
-4. CDP health check and remote debugging port 9222 verification
+4. CDP health check and remote debugging port 9333 verification
 5. First `/tv-portfolio-sync` — pulls live positions from all accounts (TFSA + RRSP + Cash)
 
 ### 3. Returning Users Quick Start
@@ -245,7 +245,7 @@ The shared library `agent-plugins-skills` (Agentic OS substrate, developer skill
 
 ### TradingView Premium (Primary Layer)
 
-* **Required for real-time market data and live order execution.** The toolkit integrates directly with TradingView Desktop (running with `--remote-debugging-port=9222`).
+* **Required for real-time market data and live order execution.** The toolkit integrates directly with TradingView Desktop (running with `--remote-debugging-port=9333`).
 
 
 * **Free/Essential Plans**: yfinance remains the fallback source for delayed data (15-20 min).

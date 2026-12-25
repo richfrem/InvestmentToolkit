@@ -23,7 +23,7 @@ The web-based financial analysis dashboard.
   > **Math Parity Gate**: A cross-language parity test (`tests/test_math_parity.py`) enforces that both Python and TypeScript engines return identical results within $0.01 tolerance[cite: 4].
 
 ### B. The Data & Execution Layer
-- **TradingView Desktop (Primary)**: Connected via Chrome DevTools Protocol (CDP) on port 9222. Used for real-time prices (Premium), portfolio sync, and live order execution directly through the TV DOM[cite: 4].
+- **TradingView Desktop (Primary)**: Connected via Chrome DevTools Protocol (CDP) on port 9333. Used for real-time prices (Premium), portfolio sync, and live order execution directly through the TV DOM[cite: 4].
 - **yfinance (Fundamentals & Fallback)**: Provides historical data, ratios, and fallback pricing when TradingView is disconnected[cite: 4].
 
 ### C. The Agentic OS (`plugins/` & `.agents/`)
@@ -65,7 +65,7 @@ graph TD
     User -->|Issues Commands| AIAgent
 
     %% TV Integration
-    Backend <-->|CDP WebSocket port 9222| TV
+    Backend <-->|CDP WebSocket port 9333| TV
     PyLayer <-->|CDP DOM Automation| TV
 
     %% External Data

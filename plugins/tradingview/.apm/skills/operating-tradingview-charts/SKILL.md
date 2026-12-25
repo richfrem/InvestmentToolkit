@@ -26,13 +26,13 @@ Paths starting with `scripts/` or `assets/` are relative to this skill's folder;
 ## Workflow
 
 1. Match the request to a mode in the table below and read its mode file.
-2. Run the health check. If port 9222 is not open, use the [setup mode](references/modes/setup.md).
+2. Run the health check. If port 9333 is not open, use the [setup mode](references/modes/setup.md).
 3. Follow the mode; chart commands change the **active chart only**.
 4. Verify on the chart (legend, drawing, alert list) before reporting success.
 
 ## Constraints
 
-- **Port 9222**: TradingView Desktop must be launched with `--remote-debugging-port=9222`; the Node CDP engine in `tradingview-cdp/` needs its dependencies installed (`npm ci`).
+- **Port 9333**: TradingView Desktop must be launched with `--remote-debugging-port=9333`; the Node CDP engine in `tradingview-cdp/` needs its dependencies installed (`npm ci`).
 - **Read-only diagnostics**: health checks never change user settings or network configuration.
 - **Single chart target**: commands act on the active chart layout; `chart-setup` uses the dedicated `agent-layout` so the owner's own layouts are untouched.
 - **Pine Script v6 only**, linted before injection (`investment_screener/backend/py_services/pine_linter.py`), no repainting or lookahead.
@@ -42,7 +42,7 @@ Paths starting with `scripts/` or `assets/` are relative to this skill's folder;
 
 | Mode | Trigger | What it does |
 |---|---|---|
-| [setup](references/modes/setup.md) | `/tv-setup`, `/tv-onboarding` | Diagnose and fix the CDP connection and port 9222 (combines the old setup and onboarding skills) |
+| [setup](references/modes/setup.md) | `/tv-setup`, `/tv-onboarding` | Diagnose and fix the CDP connection and port 9333 (combines the old setup and onboarding skills) |
 | [change-symbol](references/modes/change-symbol.md) | `/tv-change-symbol` | Switch the active chart symbol |
 | [change-type](references/modes/change-type.md) | `/tv-change-type` | Candlestick, bar, line, area, Heikin Ashi or Renko |
 | [chart-setup](references/modes/chart-setup.md) | `/tv-chart-setup` | agent-layout, symbol and timeframe in one step |
@@ -67,7 +67,7 @@ Paths starting with `scripts/` or `assets/` are relative to this skill's folder;
 
 ## Verification
 
-- `tv_health_check.py` reports OK (port 9222 open).
+- `tv_health_check.py` reports OK (port 9333 open).
 - The change shows on the chart: header symbol, legend entry, drawing, or the alert in `tv_list_alerts.py` output.
 - Routing cases for every mode are in `evals/evals.json`.
 

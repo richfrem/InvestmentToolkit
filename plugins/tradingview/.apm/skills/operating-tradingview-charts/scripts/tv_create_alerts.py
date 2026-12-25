@@ -7,7 +7,7 @@ Purpose:
     Create and reconcile TradingView price alerts from SQLite target price levels.
     Reads fundamental price tiers (Target Entry, Buy Tiers, Sell Targets, Stop Loss,
     Fair Value) from domain_model.sqlite and compares them against live TradingView alerts
-    retrieved via Chrome DevTools Protocol (CDP) on port 9222.
+    retrieved via Chrome DevTools Protocol (CDP) on port 9333.
     Detects missing or drifted alerts and supports automated creation.
 
 Layer: Plugins / TradingView / Scripts
@@ -330,9 +330,9 @@ def main():
 
     if not args.dry_run and not is_tv_running():
         print(
-            "\nTradingView Desktop not detected on port 9222.\n"
+            "\nTradingView Desktop not detected on port 9333.\n"
             "Launch it with:  python3 investment_screener/backend/py_services/tv_launch.py\n"
-            "Or manually:     open -a TradingView --args --remote-debugging-port=9222\n",
+            "Or manually:     open -a TradingView --args --remote-debugging-port=9333\n",
             file=sys.stderr,
         )
         sys.exit(1)

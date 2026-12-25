@@ -183,7 +183,7 @@ def validate_cdp_installation() -> dict:
 
 def is_tv_running() -> bool:
     """
-    Return True only if TradingView Desktop is on port 9222.
+    Return True only if TradingView Desktop is on port 9333.
     """
     try:
         req = urllib.request.urlopen(

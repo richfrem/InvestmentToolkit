@@ -66,7 +66,7 @@ def test_ensure_healthy_kills_chrome_process():
         "port_open": False,
         "chart_responsive": False,
         "chrome_version": "unknown",
-        "last_error": "Port 9222 is not responding",
+        "last_error": "Port 9333 is not responding",
     }
 
     healthy_recovery = {
@@ -100,7 +100,7 @@ def test_ensure_healthy_respawns_tv_cdp():
         "port_open": False,
         "chart_responsive": False,
         "chrome_version": "unknown",
-        "last_error": "Port 9222 is not responding",
+        "last_error": "Port 9333 is not responding",
     }
 
     healthy_recovery = {
@@ -126,14 +126,14 @@ def test_ensure_healthy_respawns_tv_cdp():
 
 def test_ensure_healthy_waits_for_port_ready():
     """
-    When unhealthy, ensure_healthy() should wait for port 9222 to become
+    When unhealthy, ensure_healthy() should wait for port 9333 to become
     ready (using _wait_for_port_ready) before calling final health_check.
     """
     unhealthy_initial = {
         "port_open": False,
         "chart_responsive": False,
         "chrome_version": "unknown",
-        "last_error": "Port 9222 is not responding",
+        "last_error": "Port 9333 is not responding",
     }
 
     healthy_recovery = {
@@ -168,7 +168,7 @@ def test_ensure_healthy_verifies_recovery():
         "port_open": False,
         "chart_responsive": False,
         "chrome_version": "unknown",
-        "last_error": "Port 9222 is not responding",
+        "last_error": "Port 9333 is not responding",
     }
 
     healthy_recovery = {
@@ -198,14 +198,14 @@ def test_ensure_healthy_verifies_recovery():
 
 def test_ensure_healthy_timeout_on_recovery_failure():
     """
-    When port 9222 does not become ready within max_wait_seconds,
+    When port 9333 does not become ready within max_wait_seconds,
     ensure_healthy() should raise an exception with timeout context.
     """
     unhealthy_initial = {
         "port_open": False,
         "chart_responsive": False,
         "chrome_version": "unknown",
-        "last_error": "Port 9222 is not responding",
+        "last_error": "Port 9333 is not responding",
     }
 
     with patch("tv_cdp_health.health_check", return_value=unhealthy_initial):
@@ -219,7 +219,7 @@ def test_ensure_healthy_timeout_on_recovery_failure():
 
                         # Exception message should mention timeout and port/time
                         error_msg = str(exc_info.value)
-                        assert "9222" in error_msg or "port" in error_msg.lower()
+                        assert "9333" in error_msg or "port" in error_msg.lower()
                         assert "30" in error_msg or "timeout" in error_msg.lower()
 
 
@@ -234,7 +234,7 @@ def test_ensure_healthy_recovery_health_check_still_fails():
         "port_open": False,
         "chart_responsive": False,
         "chrome_version": "unknown",
-        "last_error": "Port 9222 is not responding",
+        "last_error": "Port 9333 is not responding",
     }
 
     # Port open but chart still not responsive
@@ -267,7 +267,7 @@ def test_ensure_healthy_spawn_fails():
         "port_open": False,
         "chart_responsive": False,
         "chrome_version": "unknown",
-        "last_error": "Port 9222 is not responding",
+        "last_error": "Port 9333 is not responding",
     }
 
     with patch("tv_cdp_health.health_check", return_value=unhealthy_initial):
@@ -328,7 +328,7 @@ def test_kill_chrome_process_on_port_macos():
         with patch("subprocess.run", return_value=mock_lsof_result) as mock_run:
             with patch("os.kill") as mock_kill:
                 with patch("time.sleep"):
-                    result = _kill_chrome_process_on_port(9222)
+                    result = _kill_chrome_process_on_port(9333)
 
                     # Should call lsof
                     calls = [c for c in mock_run.call_args_list if "lsof" in str(c)]
@@ -349,7 +349,7 @@ def test_kill_chrome_process_on_port_windows():
         # Mock netstat output
         netstat_output = (
             "Proto  Local Address          Foreign Address        State           PID\n"
-            "TCP    0.0.0.0:9222           0.0.0.0:0              LISTENING       5678\n"
+            "TCP    0.0.0.0:9333           0.0.0.0:0              LISTENING       5678\n"
         )
         mock_netstat_result = Mock()
         mock_netstat_result.stdout = netstat_output
@@ -357,7 +357,7 @@ def test_kill_chrome_process_on_port_windows():
 
         with patch("subprocess.run", return_value=mock_netstat_result) as mock_run:
             with patch("time.sleep"):
-                result = _kill_chrome_process_on_port(9222)
+                result = _kill_chrome_process_on_port(9333)
 
                 # Should call taskkill with PID 5678
                 calls = [c for c in mock_run.call_args_list if "taskkill" in str(c)]
@@ -376,7 +376,7 @@ def test_wait_for_port_ready_success():
     mock_socket.__exit__.return_value = None
 
     with patch("socket.create_connection", return_value=mock_socket):
-        result = _wait_for_port_ready(9222, max_wait_seconds=30)
+        result = _wait_for_port_ready(9333, max_wait_seconds=30)
 
         assert result is True
 
@@ -401,7 +401,7 @@ def test_wait_for_port_ready_timeout():
     with patch("socket.create_connection", side_effect=ConnectionRefusedError("Connection refused")):
         with patch("time.sleep", side_effect=mock_sleep):  # Speed up test by mocking sleep
             with patch("time.time", side_effect=mock_time):
-                result = _wait_for_port_ready(9222, max_wait_seconds=2)
+                result = _wait_for_port_ready(9333, max_wait_seconds=2)
 
                 assert result is False
 
@@ -430,7 +430,7 @@ def test_wait_for_port_ready_exponential_backoff():
 
     with patch("time.sleep", side_effect=mock_sleep):
         with patch("socket.create_connection", side_effect=mock_create_connection):
-            result = _wait_for_port_ready(9222, max_wait_seconds=30)
+            result = _wait_for_port_ready(9333, max_wait_seconds=30)
 
             # Should have succeeded
             assert result is True

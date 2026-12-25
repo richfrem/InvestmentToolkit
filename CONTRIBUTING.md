@@ -42,7 +42,7 @@ If you encounter a repeatable bug, unexpected friction, or architectural issue w
 ### 1. Prerequisites
 - **Node.js**: v20+ and npm
 - **Python**: v3.11+
-- **TradingView Desktop** *(Optional)*: Launched with `--remote-debugging-port=9222` for live CDP DOM automation.
+- **TradingView Desktop** *(Optional)*: Launched with `--remote-debugging-port=9333` for live CDP DOM automation.
 
 ### 2. Fork & Clone
 ```bash

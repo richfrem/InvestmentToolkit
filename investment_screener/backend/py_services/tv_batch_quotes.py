@@ -10,7 +10,7 @@ Price source priority (in order):
      "current" per a 3-tier priority: regular hours -> extended hours ->
      overnight/BOATS -> regular last as the safe default.
   2. yfinance fast_info.last_price — reflects extended-hours prices when market is closed.
-     Used when TradingView is not running (port 9222 unreachable) or ticker not in watchlist.
+     Used when TradingView is not running (port 9333 unreachable) or ticker not in watchlist.
      Skipped with allow_fallback=False (--tradingview-only): a ticker TradingView cannot
      quote is then reported under "errors" and never priced from another source.
 

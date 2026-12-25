@@ -40,7 +40,7 @@ Key Functions:
     - emit_snapshot_json() - Emits the snapshot as one JSON line on stdout (Node IPC return channel)
 
 Key Input Dependencies:
-    - TradingView Desktop on CDP port 9222 (broker panel: accounts, positions, balances)
+    - TradingView Desktop on CDP port 9333 (broker panel: accounts, positions, balances)
     - investment_screener/backend/data/domain_model.sqlite (stored exchange rate; destination of the snapshot)
 
 Key Output Dependencies:
