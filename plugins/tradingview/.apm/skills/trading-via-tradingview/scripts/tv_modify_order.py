@@ -49,7 +49,7 @@ Key Functions:
 
 Script Dependencies:
     - tradingview-cdp/core/trading.js (modifyOrder, submitModify exports)
-    - TradingView Desktop running with --remote-debugging-port=9222
+    - TradingView Desktop running with --remote-debugging-port=9333
 
 Consumed by:
     - skills/modify-order/SKILL.md (via symlink)

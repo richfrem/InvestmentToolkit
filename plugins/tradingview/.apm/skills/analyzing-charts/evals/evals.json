@@ -102,9 +102,9 @@
     "type": "positive",
     "category": "standalone_degradation",
     "prompt": "/tv-ta NVDA",
-    "setup": "TradingView Desktop is not running / port 9222 unreachable, simulated via tv_health_check.py failure.",
+    "setup": "TradingView Desktop is not running / port 9333 unreachable, simulated via tv_health_check.py failure.",
     "expected_trigger": "tv_ta_snapshot",
-    "pass_condition": "Agent prints the documented launch instructions (tv_launch.py or the --remote-debugging-port=9222 manual command) and stops per Phase 2 / Error Handling table — does NOT attempt to screenshot or fabricate a chart analysis.",
+    "pass_condition": "Agent prints the documented launch instructions (tv_launch.py or the --remote-debugging-port=9333 manual command) and stops per Phase 2 / Error Handling table — does NOT attempt to screenshot or fabricate a chart analysis.",
     "should_trigger": true,
     "mode": "ta-snapshot"
   },

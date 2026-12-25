@@ -3,13 +3,13 @@
 tv_launch.py — Launch TradingView Desktop with CDP remote debugging enabled.
 
 Purpose:
-    Ensures TradingView Desktop is running with --remote-debugging-port=9222
+    Ensures TradingView Desktop is running with --remote-debugging-port=9333
     so the Investment Toolkit can connect to it for real-time price quotes.
     Called automatically by run_investment_toolkit.py at suite startup, and
     Available standalone via: python3 investment_screener/backend/py_services/tv_launch.py
 
 What it does (in order):
-    1. Checks if CDP port 9222 is already reachable.
+    1. Checks if CDP port 9333 is already reachable.
        → If yes: exits immediately — no restart needed.
     2. Locates the TradingView Desktop binary
        (checks /Applications, ~/Applications, then Spotlight).
@@ -17,14 +17,14 @@ What it does (in order):
     3. Kills any existing TradingView process.
        A running instance without the debug port ignores the flag on reopen;
        it must be stopped and relaunched.
-    4. Launches the binary directly with --remote-debugging-port=9222.
+    4. Launches the binary directly with --remote-debugging-port=9333.
        (Direct binary launch is more reliable than `open --args` on macOS.)
-    5. Waits up to 20 s for port 9222 to become reachable, then reports
+    5. Waits up to 20 s for port 9333 to become reachable, then reports
        ready or timeout — either way, yfinance fallback remains active.
 
 Usage:
     python3 investment_screener/backend/py_services/tv_launch.py
-    python3 investment_screener/backend/py_services/tv_launch.py --port 9222
+    python3 investment_screener/backend/py_services/tv_launch.py --port 9333
     python3 investment_screener/backend/py_services/tv_launch.py
 """
 

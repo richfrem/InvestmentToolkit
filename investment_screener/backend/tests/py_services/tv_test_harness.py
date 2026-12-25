@@ -7,7 +7,7 @@ Section 0.5 — DOM Selector Smoke: critical selectors that all CDP automation d
               ANY missing selector aborts the suite immediately — a missing selector means
               all form-fill tests would fail with cryptic errors, not useful diagnostics.
 Section 1  — Pine Script live cycle: inject / read / remove on the active chart.
-              Requires TradingView Desktop running on port 9222 with a chart open.
+              Requires TradingView Desktop running on port 9333 with a chart open.
 
 TV ships DOM updates 2-4 times/year; Section 0.5 catches regressions before they hide
 in cryptic automation failures downstream.
@@ -64,7 +64,7 @@ def _run_node(js: str, timeout: int = 10) -> dict:
 # ── Section 0: Prerequisites ──────────────────────────────────────────────────
 
 def check_tv_reachable() -> tuple[bool, str]:
-    """[0.1] TV reachable (port 9222) — CDP connect."""
+    """[0.1] TV reachable (port 9333) — CDP connect."""
     try:
         result = _run_node("""
 import { connect } from './connection.js';
@@ -535,7 +535,7 @@ def run_section_3() -> bool:
 def run_section_0() -> bool:
     print(f"\n{HEADER}Section 0 — Prerequisites{RESET}")
     checks = [
-        ("0.1", "TV reachable (port 9222)",      check_tv_reachable),
+        ("0.1", "TV reachable (port 9333)",      check_tv_reachable),
         ("0.2", "Broker connected",               check_broker_connected),
         ("0.3", "Account readable (TFSA/RRSP)",   check_account_readable),
         ("0.4", "Buying power > 0",               check_buying_power),

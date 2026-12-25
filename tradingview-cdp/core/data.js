@@ -5,7 +5,7 @@
  *   Retrieves quotes, OHLCV bars, graphics items, and study values from the active chart context.
  * 
  * Key Input Dependencies:
- *   None (reads live state from TradingView Desktop on port 9222 via CDP)
+ *   None (reads live state from TradingView Desktop on port 9333 via CDP)
  * 
  * Key Output Dependencies:
  *   None (returns JSON data structures)

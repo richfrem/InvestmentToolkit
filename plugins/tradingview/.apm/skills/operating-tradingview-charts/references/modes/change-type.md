@@ -9,7 +9,7 @@ Change the active TradingView chart type (candlestick, Heikin Ashi, line, area, 
 ## Constraints
 
 - Supported types only: Candlestick (1), Bar (0), Line (2), Area (3), Heikin Ashi (8), Renko (4).
-- Port 9222 liveness: TradingView Desktop must be running on port 9222.
+- Port 9333 liveness: TradingView Desktop must be running on port 9333.
 - No layout disruption: Preserves existing indicators and drawings.
 
 ## Quick start

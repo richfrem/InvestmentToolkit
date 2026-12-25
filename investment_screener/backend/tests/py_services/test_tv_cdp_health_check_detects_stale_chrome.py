@@ -21,7 +21,7 @@ from tv_cdp_health import health_check, _check_port_open, _get_chrome_version, _
 
 
 def test_health_check_port_open_returns_true():
-    """Port 9222 responds to HTTP request, port_open=True."""
+    """Port 9333 responds to HTTP request, port_open=True."""
     mock_response = Mock()
     mock_response.read.return_value = json.dumps([
         {
@@ -41,7 +41,7 @@ def test_health_check_port_open_returns_true():
 
 
 def test_health_check_port_closed_returns_false():
-    """Port 9222 is closed, port_open=False and last_error is set."""
+    """Port 9333 is closed, port_open=False and last_error is set."""
     with patch("urllib.request.urlopen", side_effect=ConnectionRefusedError("Connection refused")):
         result = health_check(timeout=5)
 
@@ -146,7 +146,7 @@ def test_check_port_open_with_timeout():
     mock_response.read.return_value = json.dumps([]).encode()
 
     with patch("urllib.request.urlopen", return_value=mock_response) as mock_urlopen:
-        result = _check_port_open(9222, timeout=3)
+        result = _check_port_open(9333, timeout=3)
 
         assert result is True
         # Verify that urlopen was called with the correct timeout

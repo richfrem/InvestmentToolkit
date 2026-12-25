@@ -5,7 +5,7 @@ tv_list_alerts.py - Fetch, analyze, and persist the active alerts currently set 
 Purpose:
     Fetch, analyze, and persist the active alerts currently set in TradingView.
 Key Input Dependencies:
-    None (reads live state from TradingView Desktop on port 9222 via CDP)
+    None (reads live state from TradingView Desktop on port 9333 via CDP)
 Key Output Dependencies:
     domain_model.sqlite `alert` table (one row per alert)
 Usage:
@@ -96,7 +96,7 @@ def save_alerts_to_db(alerts: list[dict], db_path: Path = DB_PATH) -> int:
 def fetch_active_alerts() -> list[dict]:
     """Fetch active alerts from TradingView via CDP."""
     if not is_tv_running():
-        print("TradingView Desktop is not running on port 9222. Cannot fetch alerts.", file=sys.stderr)
+        print("TradingView Desktop is not running on port 9333. Cannot fetch alerts.", file=sys.stderr)
         sys.exit(1)
 
     try:

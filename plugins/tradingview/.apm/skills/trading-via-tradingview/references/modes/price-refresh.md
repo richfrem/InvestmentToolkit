@@ -8,7 +8,7 @@ Pulls real-time prices for portfolio positions from TradingView Desktop. Prices 
 
 ## Constraints
 
-- Price source: TradingView Desktop CDP real-time quotes only (port 9222). yfinance is never used for a price.
+- Price source: TradingView Desktop CDP real-time quotes only (port 9333). yfinance is never used for a price.
 - When TradingView is not connected, stop and say so: `TradingView not connected, prices not refreshed`. Do not substitute delayed quotes and do not touch stored prices.
 - Show each quote's source (always TradingView) with a count of quoted and unquoted tickers. Mark a ticker TradingView cannot quote `ERROR` and keep its previous stored price (listed as stale); never fabricate a price.
 - Positions, share counts and book cost are never changed here; route those requests to `/tv-portfolio-sync`.

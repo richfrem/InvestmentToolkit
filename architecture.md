@@ -136,7 +136,7 @@ InvestmentToolkit/                         ← repo root
 ─────────────────── TradingView CDP Layer ────────────────────────
 
 ┌──────────────────────────────────────────────────────────────┐
-│  TradingView Desktop  (macOS app, --remote-debugging-port=9222)│
+│  TradingView Desktop  (macOS app, --remote-debugging-port=9333)│
 └──────────────────┬───────────────────────────────────────────┘
                    │ Chrome DevTools Protocol (WebSocket)
                    ▼
@@ -272,7 +272,7 @@ Both are gitignored, private data files created automatically the first time a s
 |----------------------|---------|--------|
 | **`richfrem/agent-plugins-skills`** | Upstream Agentic OS substrate (`agent-agentic-os`), developer skills, hooks, and evolution guards | Git repository dependency / plugin syncer (`.agents/`) |
 | **yfinance** (Python) | Market data: OHLCV, financials, balance sheet, income statement | Python library — `fetch_financials.py` |
-| **TradingView Desktop** | Live chart prices, order execution, broker panel sync (broker: Broker) | Chrome DevTools Protocol (WebSocket port 9222) |
+| **TradingView Desktop** | Live chart prices, order execution, broker panel sync (broker: Broker) | Chrome DevTools Protocol (WebSocket port 9333) |
 | **X.com / Grok** | News sweep and portfolio analysis | Manual paste workflow — agent generates prompt, user pastes to grok.com |
 | **SEC EDGAR** | 13F institutional filing downloads | REST (`/13f-tracker` skill) |
 
@@ -290,7 +290,7 @@ This is a **local-only** personal investment toolkit — no cloud infrastructure
 | TradingView CDP | `tradingview-cdp/` node_modules via `npm ci` (one-time) |
 | Startup | `python3 run_investment_toolkit.py` — orchestrates venv, npm, backend, frontend, TV Desktop |
 | Process model | Backend: `node dist/index.js` (requires rebuild on change). Frontend: Vite HMR. |
-| Ports | Frontend: 5173, Backend: 3001, TradingView CDP: 9222 |
+| Ports | Frontend: 5173, Backend: 3001, TradingView CDP: 9333 |
 
 ---
 

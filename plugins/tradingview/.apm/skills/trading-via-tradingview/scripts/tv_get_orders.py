@@ -39,7 +39,7 @@ Key Functions:
 
 Script Dependencies:
     - tradingview-cdp/core/trading.js (verifyOrderInBrokerPanel export)
-    - TradingView Desktop running with --remote-debugging-port=9222
+    - TradingView Desktop running with --remote-debugging-port=9333
 
 Consumed by:
     - skills/get-orders/SKILL.md (via symlink)

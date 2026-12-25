@@ -1,9 +1,9 @@
 # AGENTS.md
 
 ## Overview
-High-end investment analysis suite built around **TradingView CDP automation** (port 9222) for live prices, chart telemetry, TA sweeps, and broker execution monitoring, backed by a React 19 dashboard (port 5173) and Node.js/Express backend (port 3001). Broker integration via Questrade MCP is an optional augment for Questrade account holders. yfinance serves strictly as a background fundamentals data bridge and offline fallback.
+High-end investment analysis suite built around **TradingView CDP automation** (port 9333) for live prices, chart telemetry, TA sweeps, and broker execution monitoring, backed by a React 19 dashboard (port 5173) and Node.js/Express backend (port 3001). Broker integration via Questrade MCP is an optional augment for Questrade account holders. yfinance serves strictly as a background fundamentals data bridge and offline fallback.
 
-**Startup**: `python3 run_investment_toolkit.py` — creates venv, installs deps, launches frontend + backend + TradingView Desktop (CDP port 9222).
+**Startup**: `python3 run_investment_toolkit.py` — creates venv, installs deps, launches frontend + backend + TradingView Desktop (CDP port 9333).
 
 ## Architecture
 Complete repository structure, data flows, and subsystem architecture live in [`architecture.md`](architecture.md). ADRs and deep-dive specs live in [`docs/architecture/`](docs/architecture/).

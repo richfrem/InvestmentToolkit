@@ -44,7 +44,7 @@ Please read INIT_AGENTS.md and work through it in order: prerequisites, .env, AP
 | Python 3 with `venv` | everything | The launcher creates `venv/` and installs `requirements.txt`. The test suites run on 3.13. |
 | Node.js and npm | backend, frontend, `tradingview-cdp` | The launcher exits if Node is missing. |
 | `sqlite3` command line (optional) | inspecting databases by hand | The Python scripts do not need it. |
-| TradingView Desktop (macOS) | broker sync, live quotes, TA sweeps, alerts, Pine, order views | The launcher can start it with the debugging port. The Windows launch path in `tv_launch.py` is a placeholder, so on Windows start TradingView yourself with `--remote-debugging-port=9222`. A TradingView account is needed; Premium is recommended for real-time data. |
+| TradingView Desktop (macOS) | broker sync, live quotes, TA sweeps, alerts, Pine, order views | The launcher can start it with the debugging port. The Windows launch path in `tv_launch.py` is a placeholder, so on Windows start TradingView yourself with `--remote-debugging-port=9333`. A TradingView account is needed; Premium is recommended for real-time data. |
 | A broker connected inside TradingView's broker panel | loading holdings, cash and executed trades | No separate API credentials. See [what works without TradingView](#what-works-without-tradingview). |
 | Questrade account and its MCP server (optional) | an additional source for positions and trades | Not needed for anything else. See Step 4, step 6. |
 
@@ -58,7 +58,7 @@ cp .env.example .env
 
 The launcher only prints a note when `.env` is missing, so do this first. Defaults work. Settings that matter:
 
-- `TV_CDP_PORT=9222`: the TradingView debugging port.
+- `TV_CDP_PORT=9333`: the TradingView debugging port.
 - `QUESTRADE_ENABLED=false`: leave `false` unless you use Questrade and have completed `/questrade-setup`. TradingView is always the default source (`py_services/broker_sources.py` reads this setting).
 - `BACKEND_PORT`, `FRONTEND_PORT`: only if 3001 or 5173 are taken.
 
@@ -237,7 +237,7 @@ The `sqlite-admin` mode of the `managing-the-toolkit` skill documents restore an
 
 ### 5. TradingView, then load holdings
 
-1. `/tv-setup` (or `python3 investment_screener/backend/py_services/tv_health_check.py`) confirms port 9222 and the CDP dependencies. `/tv-onboarding` is the longer walkthrough.
+1. `/tv-setup` (or `python3 investment_screener/backend/py_services/tv_health_check.py`) confirms port 9333 and the CDP dependencies. `/tv-onboarding` is the longer walkthrough.
 2. Log in to your broker in TradingView's broker panel.
 3. `/tv-portfolio-sync`. The accounts (TFSA, RRSP, CASH) and positions are created by this first sync; there is no separate account seeding command. The skill shows a per-account diff and asks for your go-ahead before writing.
 4. Strategy pillars and sub-strategies are **not seeded** by any step yet (known gap, `references/map-debt.md` DEBT-20260930-02). They are created as theses are written.

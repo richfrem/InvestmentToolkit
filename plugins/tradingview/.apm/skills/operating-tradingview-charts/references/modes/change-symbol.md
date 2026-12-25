@@ -9,7 +9,7 @@ Change the active TradingView chart symbol via CDP.
 ## Constraints
 
 - Exact ticker format: Use exchange-appropriate symbols (e.g. `NVDA`, `PSU.U.TO`).
-- Port 9222 liveness: TradingView Desktop must be connected on port 9222.
+- Port 9333 liveness: TradingView Desktop must be connected on port 9333.
 - Single chart target: Commands modify the active chart layout only.
 
 ## Quick start

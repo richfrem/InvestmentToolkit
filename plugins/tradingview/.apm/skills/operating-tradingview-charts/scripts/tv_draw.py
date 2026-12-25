@@ -27,7 +27,7 @@ Key Functions:
     - add_chart_annotation() - Places text badge note on chart
 
 Key Input Dependencies:
-    - tradingview-cdp/ (Node.js CDP Engine on port 9222)
+    - tradingview-cdp/ (Node.js CDP Engine on port 9333)
 """
 
 from __future__ import annotations

@@ -180,7 +180,7 @@ python3 investment_screener/backend/py_services/update_thesis.py --list
 ## Setup & Infrastructure
 
 ### `/start-screener`
-**Launch the full suite.** Starts backend (port 3001) and frontend (port 5173). TradingView Desktop is auto-launched with `--remote-debugging-port=9222` if installed.
+**Launch the full suite.** Starts backend (port 3001) and frontend (port 5173). TradingView Desktop is auto-launched with `--remote-debugging-port=9333` if installed.
 
 To relaunch TradingView independently:
 ```bash

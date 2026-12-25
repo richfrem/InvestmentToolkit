@@ -1,7 +1,7 @@
 """
 Tests for place_order.py input validation and safety gates.
 Most tests run via subprocess — no TradingView required for gates 1–7.
-Tests 8–9 require TV on port 9222 and are skipped automatically when absent.
+Tests 8–9 require TV on port 9333 and are skipped automatically when absent.
 
 The risk-gates tests at the bottom of this file (5E-fix: wiring
 check_risk_gates()/build_portfolio_state_for_order() into place_order.py's
@@ -248,12 +248,12 @@ def test_market_closed_exits_5_and_ack_closed_bypasses(tmp_path):
     )
 
 
-@pytest.mark.skipif(not TV_AVAILABLE, reason="TradingView not reachable on port 9222")
+@pytest.mark.skipif(not TV_AVAILABLE, reason="TradingView not reachable on port 9333")
 def test_tradingview_connection_and_broker_login(tmp_path):
     """Verify that TradingView Desktop is running and a broker connection is active.
     This is the primary sanity check for live brokerage automation."""
     # 1. TradingView is open (since TV_AVAILABLE is True, otherwise this test is skipped)
-    assert TV_AVAILABLE, "TradingView Desktop must be open and running with remote debugging on port 9222."
+    assert TV_AVAILABLE, "TradingView Desktop must be open and running with remote debugging on port 9333."
 
     # 2. Check if broker is logged in by executing a dry-run preflight check
     portfolio = _make_portfolio(tmp_path, age_minutes=0)
@@ -269,7 +269,7 @@ def test_tradingview_connection_and_broker_login(tmp_path):
     )
 
 
-@pytest.mark.skipif(not TV_AVAILABLE, reason="TradingView not reachable on port 9222")
+@pytest.mark.skipif(not TV_AVAILABLE, reason="TradingView not reachable on port 9333")
 def test_fresh_portfolio_exits_0(tmp_path):
     """Positions synced under 60 minutes ago must produce exit 0."""
     portfolio = _make_portfolio(tmp_path, age_minutes=0)
@@ -291,7 +291,7 @@ def test_fresh_portfolio_exits_0(tmp_path):
     assert "freshnessWarning" not in combined, "Should not have freshness warning for fresh portfolio"
 
 
-@pytest.mark.skipif(not TV_AVAILABLE, reason="TradingView not reachable on port 9222")
+@pytest.mark.skipif(not TV_AVAILABLE, reason="TradingView not reachable on port 9333")
 def test_size_cap_exits_3(tmp_path):
     """A limit order whose cost (limitPrice × shares) exceeds --max-order-value must exit 3.
     Must use a limit order — market orders have costEstimate=null and cannot trigger the cap."""

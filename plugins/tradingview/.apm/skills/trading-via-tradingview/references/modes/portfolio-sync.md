@@ -22,7 +22,7 @@ python3 investment_screener/backend/py_services/fetch_broker_data.py --snapshot
 
 ## Workflow
 
-1. Run pre-flight health check on port 9222.
+1. Run pre-flight health check on port 9333.
 2. Fetch TV broker snapshot across all accounts (TFSA, RRSP, Cash):
    `python3 investment_screener/backend/py_services/fetch_broker_data.py --snapshot`
 3. Compute diff vs existing SQLite database holdings.

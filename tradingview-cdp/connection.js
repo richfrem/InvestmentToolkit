@@ -6,7 +6,7 @@
  *   on the active TradingView Desktop page.
  * 
  * Key Input Dependencies:
- *   None (discovers Chrome/TradingView debugging target list on port 9222/9333)
+ *   None (discovers Chrome/TradingView debugging target list on TV_CDP_PORT, default 9333)
  * 
  * Key Output Dependencies:
  *   None (returns active CDP client connection object)
@@ -33,7 +33,7 @@ let client = null;
 let targetInfo = null;
 const CDP_HOST = 'localhost';
 // Read port from env var (or repo-root .env) so the port can be changed without editing source.
-// Launch TradingView with a non-standard port: TV_CDP_PORT=9333 python3 run_investment_toolkit.py
+// Launch TradingView with a non-default port: TV_CDP_PORT=9444 python3 run_investment_toolkit.py
 // connection.js and the launch scripts both honour this variable.
 const CDP_PORT = parseInt(loadDotEnvPort(), 10);
 const MAX_RETRIES = 5;

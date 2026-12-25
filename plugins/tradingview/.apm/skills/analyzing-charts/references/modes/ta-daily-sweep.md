@@ -8,7 +8,7 @@ Batch daily Technical Analysis sweep across all portfolio holdings.
 
 ## Constraints
 
-- CDP automation: Requires TradingView Desktop port 9222 open.
+- CDP automation: Requires TradingView Desktop port 9333 open.
 - Full portfolio sweep: Evaluates all active holdings sequentially.
 - Standard indicators: Uses Multi-EMA (21/50/200) and volume bias levels.
 
@@ -20,7 +20,7 @@ python3 scripts/ta_sweep_batch.py
 
 ## Workflow
 
-1. Pre-flight check on port 9222.
+1. Pre-flight check on port 9333.
 2. Load all portfolio holdings from `domain_model.sqlite`.
 3. For each ticker: switch chart, read Data Window EMA levels, capture screenshot.
 4. Synthesize technical posture (Bullish, Neutral, Bearish, At Key Support).
