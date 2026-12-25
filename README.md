@@ -232,10 +232,10 @@ file in place of these databases.
 The four project plugins install with [APM](https://github.com/microsoft/apm) (verified with APM 0.33.0; see `INIT_AGENTS.md` Step 2a for installing APM). The root `apm.yml` lists them, so from the repository root:
 
 ```bash
-apm install --target agent-skills
+apm install --force --target agent-skills,copilot,agy,codex,claude
 ```
 
-This deploys the skills into `.agents/skills/` and writes `apm.lock.yaml`. Questrade also declares an MCP server; `apm` reports that the `agent-skills` target cannot configure it (the skills still install), so set the Questrade MCP up with `/questrade-setup`. Never edit the deployed copies; change the plugin source and reinstall.
+This deploys the skills into `.agents/skills/` and `.claude/skills/`, configures the Questrade MCP server for each tool, and writes `apm.lock.yaml`. Finish the Questrade connection with `/questrade-setup`. `--force` replaces older deployed copies; without it, APM can stop with "no trustworthy local deployment baseline". List every tool you use: leaving one out of `--target` can remove its MCP connection. Never edit the deployed copies; change the plugin source and reinstall.
 
 The shared library `agent-plugins-skills` (Agentic OS substrate, developer skills) is a separate package set installed **globally** with APM from your own clone, not through this repo's `apm.yml`. `INIT_AGENTS.md` Step 2b shows how to check it and install it; the library's own `INSTALL.md` is the full guide.
 
